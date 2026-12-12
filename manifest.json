@@ -1,9 +1,14 @@
 {
-  "version": "2.0.0",
-  "updatedAt": "2026-11-26T02:28:45.262Z",
+  "version": "2.1.0",
+  "updatedAt": "2026-12-12T08:14:00.187Z",
   "repoUrl": "https://github.com/sorithya/professor-ai-voice-vault",
   "rawBaseUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main",
   "categories": [
+    {
+      "id": "character-roles",
+      "labelEn": "Character Roles",
+      "labelKh": "សម្លេងតួអង្គនីមួយៗ"
+    },
     {
       "id": "characters",
       "labelEn": "Characters",
@@ -51,6 +56,2658 @@
     }
   ],
   "voices": [
+    {
+      "id": "role-male-lead-01",
+      "fileName": "តួឯកប្រុស (1).mp3",
+      "relPath": "សម្លេងតួអង្គនីមួយៗ/1. តួឯកប្រុស/តួឯកប្រុស (1).mp3",
+      "category": "character-roles",
+      "categoryLabelEn": "Character Roles",
+      "categoryLabelKh": "សម្លេងតួអង្គនីមួយៗ",
+      "gender": "Male",
+      "nameEn": "Male Lead 01",
+      "nameKh": "តួឯកប្រុស ១",
+      "seconds": 7.2,
+      "sizeBytes": 173376,
+      "sha256": "941ffec828b6652b2339dea868fc14aad1044af14996c17ac02fab8adece8b0d",
+      "downloadUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/1.%20%E1%9E%8F%E1%9E%BD%E1%9E%AF%E1%9E%80%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F/%E1%9E%8F%E1%9E%BD%E1%9E%AF%E1%9E%80%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F%20(1).mp3",
+      "streamUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/1.%20%E1%9E%8F%E1%9E%BD%E1%9E%AF%E1%9E%80%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F/%E1%9E%8F%E1%9E%BD%E1%9E%AF%E1%9E%80%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F%20(1).mp3",
+      "tags": [
+        {
+          "en": "Male Lead",
+          "kh": "តួឯកប្រុស"
+        },
+        {
+          "en": "Drama Pack",
+          "kh": "រឿងភាគ"
+        }
+      ]
+    },
+    {
+      "id": "role-male-lead-02",
+      "fileName": "តួឯកប្រុស (2).mp3",
+      "relPath": "សម្លេងតួអង្គនីមួយៗ/1. តួឯកប្រុស/តួឯកប្រុស (2).mp3",
+      "category": "character-roles",
+      "categoryLabelEn": "Character Roles",
+      "categoryLabelKh": "សម្លេងតួអង្គនីមួយៗ",
+      "gender": "Male",
+      "nameEn": "Male Lead 02",
+      "nameKh": "តួឯកប្រុស ២",
+      "seconds": 6,
+      "sizeBytes": 142848,
+      "sha256": "e551b460837719608c38f3385b996f6480530b24ae76c1ebb2ef95451c366e1c",
+      "downloadUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/1.%20%E1%9E%8F%E1%9E%BD%E1%9E%AF%E1%9E%80%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F/%E1%9E%8F%E1%9E%BD%E1%9E%AF%E1%9E%80%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F%20(2).mp3",
+      "streamUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/1.%20%E1%9E%8F%E1%9E%BD%E1%9E%AF%E1%9E%80%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F/%E1%9E%8F%E1%9E%BD%E1%9E%AF%E1%9E%80%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F%20(2).mp3",
+      "tags": [
+        {
+          "en": "Male Lead",
+          "kh": "តួឯកប្រុស"
+        },
+        {
+          "en": "Drama Pack",
+          "kh": "រឿងភាគ"
+        }
+      ]
+    },
+    {
+      "id": "role-male-lead-03",
+      "fileName": "តួឯកប្រុស (3).mp3",
+      "relPath": "សម្លេងតួអង្គនីមួយៗ/1. តួឯកប្រុស/តួឯកប្រុស (3).mp3",
+      "category": "character-roles",
+      "categoryLabelEn": "Character Roles",
+      "categoryLabelKh": "សម្លេងតួអង្គនីមួយៗ",
+      "gender": "Male",
+      "nameEn": "Male Lead 03",
+      "nameKh": "តួឯកប្រុស ៣",
+      "seconds": 6.9,
+      "sizeBytes": 165888,
+      "sha256": "165f1357482db72251ed63e7864122583d217caf4cb905e65a6c23ad3475896b",
+      "downloadUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/1.%20%E1%9E%8F%E1%9E%BD%E1%9E%AF%E1%9E%80%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F/%E1%9E%8F%E1%9E%BD%E1%9E%AF%E1%9E%80%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F%20(3).mp3",
+      "streamUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/1.%20%E1%9E%8F%E1%9E%BD%E1%9E%AF%E1%9E%80%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F/%E1%9E%8F%E1%9E%BD%E1%9E%AF%E1%9E%80%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F%20(3).mp3",
+      "tags": [
+        {
+          "en": "Male Lead",
+          "kh": "តួឯកប្រុស"
+        },
+        {
+          "en": "Drama Pack",
+          "kh": "រឿងភាគ"
+        }
+      ]
+    },
+    {
+      "id": "role-male-lead-04",
+      "fileName": "តួឯកប្រុស (4).mp3",
+      "relPath": "សម្លេងតួអង្គនីមួយៗ/1. តួឯកប្រុស/តួឯកប្រុស (4).mp3",
+      "category": "character-roles",
+      "categoryLabelEn": "Character Roles",
+      "categoryLabelKh": "សម្លេងតួអង្គនីមួយៗ",
+      "gender": "Male",
+      "nameEn": "Male Lead 04",
+      "nameKh": "តួឯកប្រុស ៤",
+      "seconds": 6.7,
+      "sizeBytes": 161856,
+      "sha256": "f23ba66b3abb8177f75aa893481f7c96add10e236683693c8a9084465e2a94a9",
+      "downloadUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/1.%20%E1%9E%8F%E1%9E%BD%E1%9E%AF%E1%9E%80%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F/%E1%9E%8F%E1%9E%BD%E1%9E%AF%E1%9E%80%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F%20(4).mp3",
+      "streamUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/1.%20%E1%9E%8F%E1%9E%BD%E1%9E%AF%E1%9E%80%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F/%E1%9E%8F%E1%9E%BD%E1%9E%AF%E1%9E%80%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F%20(4).mp3",
+      "tags": [
+        {
+          "en": "Male Lead",
+          "kh": "តួឯកប្រុស"
+        },
+        {
+          "en": "Drama Pack",
+          "kh": "រឿងភាគ"
+        }
+      ]
+    },
+    {
+      "id": "role-male-lead-05",
+      "fileName": "តួឯកប្រុស (5).mp3",
+      "relPath": "សម្លេងតួអង្គនីមួយៗ/1. តួឯកប្រុស/តួឯកប្រុស (5).mp3",
+      "category": "character-roles",
+      "categoryLabelEn": "Character Roles",
+      "categoryLabelKh": "សម្លេងតួអង្គនីមួយៗ",
+      "gender": "Male",
+      "nameEn": "Male Lead 05",
+      "nameKh": "តួឯកប្រុស ៥",
+      "seconds": 6.1,
+      "sizeBytes": 146880,
+      "sha256": "9f985d67084e919619368b19f5d7e828bdf411193b417fa4e9cf26d0bcc531ab",
+      "downloadUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/1.%20%E1%9E%8F%E1%9E%BD%E1%9E%AF%E1%9E%80%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F/%E1%9E%8F%E1%9E%BD%E1%9E%AF%E1%9E%80%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F%20(5).mp3",
+      "streamUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/1.%20%E1%9E%8F%E1%9E%BD%E1%9E%AF%E1%9E%80%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F/%E1%9E%8F%E1%9E%BD%E1%9E%AF%E1%9E%80%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F%20(5).mp3",
+      "tags": [
+        {
+          "en": "Male Lead",
+          "kh": "តួឯកប្រុស"
+        },
+        {
+          "en": "Drama Pack",
+          "kh": "រឿងភាគ"
+        }
+      ]
+    },
+    {
+      "id": "role-male-support-01",
+      "fileName": "តួរង_ប្រុស (1).mp3",
+      "relPath": "សម្លេងតួអង្គនីមួយៗ/2. តួរងប្រុស/តួរង_ប្រុស (1).mp3",
+      "category": "character-roles",
+      "categoryLabelEn": "Character Roles",
+      "categoryLabelKh": "សម្លេងតួអង្គនីមួយៗ",
+      "gender": "Male",
+      "nameEn": "Male Support 01",
+      "nameKh": "តួរងប្រុស ១",
+      "seconds": 4.7,
+      "sizeBytes": 112320,
+      "sha256": "6bdcb3ce13948f8129921ec96db37e568a4881821c667ef49b35e0b255c744a7",
+      "downloadUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/2.%20%E1%9E%8F%E1%9E%BD%E1%9E%9A%E1%9E%84%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F/%E1%9E%8F%E1%9E%BD%E1%9E%9A%E1%9E%84_%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F%20(1).mp3",
+      "streamUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/2.%20%E1%9E%8F%E1%9E%BD%E1%9E%9A%E1%9E%84%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F/%E1%9E%8F%E1%9E%BD%E1%9E%9A%E1%9E%84_%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F%20(1).mp3",
+      "tags": [
+        {
+          "en": "Support",
+          "kh": "តួរងប្រុស"
+        },
+        {
+          "en": "Drama Pack",
+          "kh": "រឿងភាគ"
+        }
+      ]
+    },
+    {
+      "id": "role-male-support-02",
+      "fileName": "តួរង_ប្រុស (2).mp3",
+      "relPath": "សម្លេងតួអង្គនីមួយៗ/2. តួរងប្រុស/តួរង_ប្រុស (2).mp3",
+      "category": "character-roles",
+      "categoryLabelEn": "Character Roles",
+      "categoryLabelKh": "សម្លេងតួអង្គនីមួយៗ",
+      "gender": "Male",
+      "nameEn": "Male Support 02",
+      "nameKh": "តួរងប្រុស ២",
+      "seconds": 6.7,
+      "sizeBytes": 161856,
+      "sha256": "cdd94e99cc2ba93e17567415448d9d37304285bc7574e60d3f83068447625995",
+      "downloadUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/2.%20%E1%9E%8F%E1%9E%BD%E1%9E%9A%E1%9E%84%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F/%E1%9E%8F%E1%9E%BD%E1%9E%9A%E1%9E%84_%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F%20(2).mp3",
+      "streamUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/2.%20%E1%9E%8F%E1%9E%BD%E1%9E%9A%E1%9E%84%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F/%E1%9E%8F%E1%9E%BD%E1%9E%9A%E1%9E%84_%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F%20(2).mp3",
+      "tags": [
+        {
+          "en": "Support",
+          "kh": "តួរងប្រុស"
+        },
+        {
+          "en": "Drama Pack",
+          "kh": "រឿងភាគ"
+        }
+      ]
+    },
+    {
+      "id": "role-male-support-03",
+      "fileName": "តួរង_ប្រុស (3).mp3",
+      "relPath": "សម្លេងតួអង្គនីមួយៗ/2. តួរងប្រុស/តួរង_ប្រុស (3).mp3",
+      "category": "character-roles",
+      "categoryLabelEn": "Character Roles",
+      "categoryLabelKh": "សម្លេងតួអង្គនីមួយៗ",
+      "gender": "Male",
+      "nameEn": "Male Support 03",
+      "nameKh": "តួរងប្រុស ៣",
+      "seconds": 7.2,
+      "sizeBytes": 173376,
+      "sha256": "bca2fab0eaef54f9298a2b49c287fc72f3009f3014e8b920f9e229f714a9b301",
+      "downloadUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/2.%20%E1%9E%8F%E1%9E%BD%E1%9E%9A%E1%9E%84%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F/%E1%9E%8F%E1%9E%BD%E1%9E%9A%E1%9E%84_%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F%20(3).mp3",
+      "streamUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/2.%20%E1%9E%8F%E1%9E%BD%E1%9E%9A%E1%9E%84%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F/%E1%9E%8F%E1%9E%BD%E1%9E%9A%E1%9E%84_%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F%20(3).mp3",
+      "tags": [
+        {
+          "en": "Support",
+          "kh": "តួរងប្រុស"
+        },
+        {
+          "en": "Drama Pack",
+          "kh": "រឿងភាគ"
+        }
+      ]
+    },
+    {
+      "id": "role-male-support-04",
+      "fileName": "តួរង_ប្រុស (4).mp3",
+      "relPath": "សម្លេងតួអង្គនីមួយៗ/2. តួរងប្រុស/តួរង_ប្រុស (4).mp3",
+      "category": "character-roles",
+      "categoryLabelEn": "Character Roles",
+      "categoryLabelKh": "សម្លេងតួអង្គនីមួយៗ",
+      "gender": "Male",
+      "nameEn": "Male Support 04",
+      "nameKh": "តួរងប្រុស ៤",
+      "seconds": 6.1,
+      "sizeBytes": 146880,
+      "sha256": "a66c63683c0ea9b5d3065ca640b931cc3235d2c285cdaa5de31c8c4d84d11ad4",
+      "downloadUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/2.%20%E1%9E%8F%E1%9E%BD%E1%9E%9A%E1%9E%84%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F/%E1%9E%8F%E1%9E%BD%E1%9E%9A%E1%9E%84_%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F%20(4).mp3",
+      "streamUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/2.%20%E1%9E%8F%E1%9E%BD%E1%9E%9A%E1%9E%84%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F/%E1%9E%8F%E1%9E%BD%E1%9E%9A%E1%9E%84_%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F%20(4).mp3",
+      "tags": [
+        {
+          "en": "Support",
+          "kh": "តួរងប្រុស"
+        },
+        {
+          "en": "Drama Pack",
+          "kh": "រឿងភាគ"
+        }
+      ]
+    },
+    {
+      "id": "role-male-support-05",
+      "fileName": "តួរង_ប្រុស (5).mp3",
+      "relPath": "សម្លេងតួអង្គនីមួយៗ/2. តួរងប្រុស/តួរង_ប្រុស (5).mp3",
+      "category": "character-roles",
+      "categoryLabelEn": "Character Roles",
+      "categoryLabelKh": "សម្លេងតួអង្គនីមួយៗ",
+      "gender": "Male",
+      "nameEn": "Male Support 05",
+      "nameKh": "តួរងប្រុស ៥",
+      "seconds": 6,
+      "sizeBytes": 142848,
+      "sha256": "91b206ca12d98246aa76457f4d665395bed1b5919529d2c792538f797f956f2a",
+      "downloadUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/2.%20%E1%9E%8F%E1%9E%BD%E1%9E%9A%E1%9E%84%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F/%E1%9E%8F%E1%9E%BD%E1%9E%9A%E1%9E%84_%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F%20(5).mp3",
+      "streamUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/2.%20%E1%9E%8F%E1%9E%BD%E1%9E%9A%E1%9E%84%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F/%E1%9E%8F%E1%9E%BD%E1%9E%9A%E1%9E%84_%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F%20(5).mp3",
+      "tags": [
+        {
+          "en": "Support",
+          "kh": "តួរងប្រុស"
+        },
+        {
+          "en": "Drama Pack",
+          "kh": "រឿងភាគ"
+        }
+      ]
+    },
+    {
+      "id": "role-mature-man-01",
+      "fileName": "តួប្រុសវ័យចំណាស់(1).mp3",
+      "relPath": "សម្លេងតួអង្គនីមួយៗ/3. តួប្រុសវ័យចំណាស់/តួប្រុសវ័យចំណាស់(1).mp3",
+      "category": "character-roles",
+      "categoryLabelEn": "Character Roles",
+      "categoryLabelKh": "សម្លេងតួអង្គនីមួយៗ",
+      "gender": "Male",
+      "nameEn": "Mature Man 01",
+      "nameKh": "តួប្រុសវ័យចំណាស់ ១",
+      "seconds": 4.7,
+      "sizeBytes": 112320,
+      "sha256": "ecb0c560c5dc309824e5dfd34472f8957e7651c4cadc4f6ad7823d2403b2b802",
+      "downloadUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/3.%20%E1%9E%8F%E1%9E%BD%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F%E1%9E%9C%E1%9F%90%E1%9E%99%E1%9E%85%E1%9F%86%E1%9E%8E%E1%9E%B6%E1%9E%9F%E1%9F%8B/%E1%9E%8F%E1%9E%BD%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F%E1%9E%9C%E1%9F%90%E1%9E%99%E1%9E%85%E1%9F%86%E1%9E%8E%E1%9E%B6%E1%9E%9F%E1%9F%8B(1).mp3",
+      "streamUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/3.%20%E1%9E%8F%E1%9E%BD%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F%E1%9E%9C%E1%9F%90%E1%9E%99%E1%9E%85%E1%9F%86%E1%9E%8E%E1%9E%B6%E1%9E%9F%E1%9F%8B/%E1%9E%8F%E1%9E%BD%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F%E1%9E%9C%E1%9F%90%E1%9E%99%E1%9E%85%E1%9F%86%E1%9E%8E%E1%9E%B6%E1%9E%9F%E1%9F%8B(1).mp3",
+      "tags": [
+        {
+          "en": "Mature",
+          "kh": "វ័យចំណាស់"
+        },
+        {
+          "en": "Drama Pack",
+          "kh": "រឿងភាគ"
+        }
+      ]
+    },
+    {
+      "id": "role-mature-man-02",
+      "fileName": "តួប្រុសវ័យចំណាស់(2).mp3",
+      "relPath": "សម្លេងតួអង្គនីមួយៗ/3. តួប្រុសវ័យចំណាស់/តួប្រុសវ័យចំណាស់(2).mp3",
+      "category": "character-roles",
+      "categoryLabelEn": "Character Roles",
+      "categoryLabelKh": "សម្លេងតួអង្គនីមួយៗ",
+      "gender": "Male",
+      "nameEn": "Mature Man 02",
+      "nameKh": "តួប្រុសវ័យចំណាស់ ២",
+      "seconds": 7.2,
+      "sizeBytes": 173376,
+      "sha256": "bca2fab0eaef54f9298a2b49c287fc72f3009f3014e8b920f9e229f714a9b301",
+      "downloadUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/3.%20%E1%9E%8F%E1%9E%BD%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F%E1%9E%9C%E1%9F%90%E1%9E%99%E1%9E%85%E1%9F%86%E1%9E%8E%E1%9E%B6%E1%9E%9F%E1%9F%8B/%E1%9E%8F%E1%9E%BD%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F%E1%9E%9C%E1%9F%90%E1%9E%99%E1%9E%85%E1%9F%86%E1%9E%8E%E1%9E%B6%E1%9E%9F%E1%9F%8B(2).mp3",
+      "streamUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/3.%20%E1%9E%8F%E1%9E%BD%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F%E1%9E%9C%E1%9F%90%E1%9E%99%E1%9E%85%E1%9F%86%E1%9E%8E%E1%9E%B6%E1%9E%9F%E1%9F%8B/%E1%9E%8F%E1%9E%BD%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F%E1%9E%9C%E1%9F%90%E1%9E%99%E1%9E%85%E1%9F%86%E1%9E%8E%E1%9E%B6%E1%9E%9F%E1%9F%8B(2).mp3",
+      "tags": [
+        {
+          "en": "Mature",
+          "kh": "វ័យចំណាស់"
+        },
+        {
+          "en": "Drama Pack",
+          "kh": "រឿងភាគ"
+        }
+      ]
+    },
+    {
+      "id": "role-mature-man-03",
+      "fileName": "តួប្រុសវ័យចំណាស់(3).mp3",
+      "relPath": "សម្លេងតួអង្គនីមួយៗ/3. តួប្រុសវ័យចំណាស់/តួប្រុសវ័យចំណាស់(3).mp3",
+      "category": "character-roles",
+      "categoryLabelEn": "Character Roles",
+      "categoryLabelKh": "សម្លេងតួអង្គនីមួយៗ",
+      "gender": "Male",
+      "nameEn": "Mature Man 03",
+      "nameKh": "តួប្រុសវ័យចំណាស់ ៣",
+      "seconds": 5.6,
+      "sizeBytes": 135360,
+      "sha256": "a2fe8f95a1df037f3906a664a4e2062a761e7f97aa805764d23adcfa05f79734",
+      "downloadUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/3.%20%E1%9E%8F%E1%9E%BD%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F%E1%9E%9C%E1%9F%90%E1%9E%99%E1%9E%85%E1%9F%86%E1%9E%8E%E1%9E%B6%E1%9E%9F%E1%9F%8B/%E1%9E%8F%E1%9E%BD%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F%E1%9E%9C%E1%9F%90%E1%9E%99%E1%9E%85%E1%9F%86%E1%9E%8E%E1%9E%B6%E1%9E%9F%E1%9F%8B(3).mp3",
+      "streamUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/3.%20%E1%9E%8F%E1%9E%BD%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F%E1%9E%9C%E1%9F%90%E1%9E%99%E1%9E%85%E1%9F%86%E1%9E%8E%E1%9E%B6%E1%9E%9F%E1%9F%8B/%E1%9E%8F%E1%9E%BD%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F%E1%9E%9C%E1%9F%90%E1%9E%99%E1%9E%85%E1%9F%86%E1%9E%8E%E1%9E%B6%E1%9E%9F%E1%9F%8B(3).mp3",
+      "tags": [
+        {
+          "en": "Mature",
+          "kh": "វ័យចំណាស់"
+        },
+        {
+          "en": "Drama Pack",
+          "kh": "រឿងភាគ"
+        }
+      ]
+    },
+    {
+      "id": "role-mature-man-04",
+      "fileName": "តួប្រុសវ័យចំណាស់(4).mp3",
+      "relPath": "សម្លេងតួអង្គនីមួយៗ/3. តួប្រុសវ័យចំណាស់/តួប្រុសវ័យចំណាស់(4).mp3",
+      "category": "character-roles",
+      "categoryLabelEn": "Character Roles",
+      "categoryLabelKh": "សម្លេងតួអង្គនីមួយៗ",
+      "gender": "Male",
+      "nameEn": "Mature Man 04",
+      "nameKh": "តួប្រុសវ័យចំណាស់ ៤",
+      "seconds": 6.1,
+      "sizeBytes": 146880,
+      "sha256": "22f30e43823e92dbf74919976cafc33d5e4e151ac1641bdab8a2fc4358cb4d9d",
+      "downloadUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/3.%20%E1%9E%8F%E1%9E%BD%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F%E1%9E%9C%E1%9F%90%E1%9E%99%E1%9E%85%E1%9F%86%E1%9E%8E%E1%9E%B6%E1%9E%9F%E1%9F%8B/%E1%9E%8F%E1%9E%BD%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F%E1%9E%9C%E1%9F%90%E1%9E%99%E1%9E%85%E1%9F%86%E1%9E%8E%E1%9E%B6%E1%9E%9F%E1%9F%8B(4).mp3",
+      "streamUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/3.%20%E1%9E%8F%E1%9E%BD%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F%E1%9E%9C%E1%9F%90%E1%9E%99%E1%9E%85%E1%9F%86%E1%9E%8E%E1%9E%B6%E1%9E%9F%E1%9F%8B/%E1%9E%8F%E1%9E%BD%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F%E1%9E%9C%E1%9F%90%E1%9E%99%E1%9E%85%E1%9F%86%E1%9E%8E%E1%9E%B6%E1%9E%9F%E1%9F%8B(4).mp3",
+      "tags": [
+        {
+          "en": "Mature",
+          "kh": "វ័យចំណាស់"
+        },
+        {
+          "en": "Drama Pack",
+          "kh": "រឿងភាគ"
+        }
+      ]
+    },
+    {
+      "id": "role-mature-man-05",
+      "fileName": "តួប្រុសវ័យចំណាស់(5).mp3",
+      "relPath": "សម្លេងតួអង្គនីមួយៗ/3. តួប្រុសវ័យចំណាស់/តួប្រុសវ័យចំណាស់(5).mp3",
+      "category": "character-roles",
+      "categoryLabelEn": "Character Roles",
+      "categoryLabelKh": "សម្លេងតួអង្គនីមួយៗ",
+      "gender": "Male",
+      "nameEn": "Mature Man 05",
+      "nameKh": "តួប្រុសវ័យចំណាស់ ៥",
+      "seconds": 6.7,
+      "sizeBytes": 161856,
+      "sha256": "1c500caf25783e1aa793e0cd0f78bddbcf5da37d1de7b4b0ee3b4095d782d81d",
+      "downloadUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/3.%20%E1%9E%8F%E1%9E%BD%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F%E1%9E%9C%E1%9F%90%E1%9E%99%E1%9E%85%E1%9F%86%E1%9E%8E%E1%9E%B6%E1%9E%9F%E1%9F%8B/%E1%9E%8F%E1%9E%BD%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F%E1%9E%9C%E1%9F%90%E1%9E%99%E1%9E%85%E1%9F%86%E1%9E%8E%E1%9E%B6%E1%9E%9F%E1%9F%8B(5).mp3",
+      "streamUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/3.%20%E1%9E%8F%E1%9E%BD%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F%E1%9E%9C%E1%9F%90%E1%9E%99%E1%9E%85%E1%9F%86%E1%9E%8E%E1%9E%B6%E1%9E%9F%E1%9F%8B/%E1%9E%8F%E1%9E%BD%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F%E1%9E%9C%E1%9F%90%E1%9E%99%E1%9E%85%E1%9F%86%E1%9E%8E%E1%9E%B6%E1%9E%9F%E1%9F%8B(5).mp3",
+      "tags": [
+        {
+          "en": "Mature",
+          "kh": "វ័យចំណាស់"
+        },
+        {
+          "en": "Drama Pack",
+          "kh": "រឿងភាគ"
+        }
+      ]
+    },
+    {
+      "id": "role-male-villain-01",
+      "fileName": "តួកាចប្រុស (1).mp3",
+      "relPath": "សម្លេងតួអង្គនីមួយៗ/4. តួកាចប្រុស/តួកាចប្រុស (1).mp3",
+      "category": "character-roles",
+      "categoryLabelEn": "Character Roles",
+      "categoryLabelKh": "សម្លេងតួអង្គនីមួយៗ",
+      "gender": "Male",
+      "nameEn": "Male Villain 01",
+      "nameKh": "តួកាចប្រុស ១",
+      "seconds": 7.9,
+      "sizeBytes": 188928,
+      "sha256": "c06767d1e0cc6ba9df3c45ed7612889cc9eba21e97713547c328246d3187f3c9",
+      "downloadUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/4.%20%E1%9E%8F%E1%9E%BD%E1%9E%80%E1%9E%B6%E1%9E%85%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F/%E1%9E%8F%E1%9E%BD%E1%9E%80%E1%9E%B6%E1%9E%85%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F%20(1).mp3",
+      "streamUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/4.%20%E1%9E%8F%E1%9E%BD%E1%9E%80%E1%9E%B6%E1%9E%85%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F/%E1%9E%8F%E1%9E%BD%E1%9E%80%E1%9E%B6%E1%9E%85%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F%20(1).mp3",
+      "tags": [
+        {
+          "en": "Villain",
+          "kh": "តួកាចប្រុស"
+        },
+        {
+          "en": "Drama Pack",
+          "kh": "រឿងភាគ"
+        }
+      ]
+    },
+    {
+      "id": "role-male-villain-02",
+      "fileName": "តួកាចប្រុស (2).mp3",
+      "relPath": "សម្លេងតួអង្គនីមួយៗ/4. តួកាចប្រុស/តួកាចប្រុស (2).mp3",
+      "category": "character-roles",
+      "categoryLabelEn": "Character Roles",
+      "categoryLabelKh": "សម្លេងតួអង្គនីមួយៗ",
+      "gender": "Male",
+      "nameEn": "Male Villain 02",
+      "nameKh": "តួកាចប្រុស ២",
+      "seconds": 5.3,
+      "sizeBytes": 127296,
+      "sha256": "0aae0f449c6a31bb8887603d3121ed33e258c38eaeef6df85145d8b16cc5eef8",
+      "downloadUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/4.%20%E1%9E%8F%E1%9E%BD%E1%9E%80%E1%9E%B6%E1%9E%85%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F/%E1%9E%8F%E1%9E%BD%E1%9E%80%E1%9E%B6%E1%9E%85%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F%20(2).mp3",
+      "streamUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/4.%20%E1%9E%8F%E1%9E%BD%E1%9E%80%E1%9E%B6%E1%9E%85%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F/%E1%9E%8F%E1%9E%BD%E1%9E%80%E1%9E%B6%E1%9E%85%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F%20(2).mp3",
+      "tags": [
+        {
+          "en": "Villain",
+          "kh": "តួកាចប្រុស"
+        },
+        {
+          "en": "Drama Pack",
+          "kh": "រឿងភាគ"
+        }
+      ]
+    },
+    {
+      "id": "role-male-villain-03",
+      "fileName": "តួកាចប្រុស (3).mp3",
+      "relPath": "សម្លេងតួអង្គនីមួយៗ/4. តួកាចប្រុស/តួកាចប្រុស (3).mp3",
+      "category": "character-roles",
+      "categoryLabelEn": "Character Roles",
+      "categoryLabelKh": "សម្លេងតួអង្គនីមួយៗ",
+      "gender": "Male",
+      "nameEn": "Male Villain 03",
+      "nameKh": "តួកាចប្រុស ៣",
+      "seconds": 7.2,
+      "sizeBytes": 173376,
+      "sha256": "d344e788ad239d67c7d23c9fee6e10358124857e2d909a096d10670ddb4ae35e",
+      "downloadUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/4.%20%E1%9E%8F%E1%9E%BD%E1%9E%80%E1%9E%B6%E1%9E%85%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F/%E1%9E%8F%E1%9E%BD%E1%9E%80%E1%9E%B6%E1%9E%85%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F%20(3).mp3",
+      "streamUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/4.%20%E1%9E%8F%E1%9E%BD%E1%9E%80%E1%9E%B6%E1%9E%85%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F/%E1%9E%8F%E1%9E%BD%E1%9E%80%E1%9E%B6%E1%9E%85%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F%20(3).mp3",
+      "tags": [
+        {
+          "en": "Villain",
+          "kh": "តួកាចប្រុស"
+        },
+        {
+          "en": "Drama Pack",
+          "kh": "រឿងភាគ"
+        }
+      ]
+    },
+    {
+      "id": "role-male-villain-04",
+      "fileName": "តួកាចប្រុស (4).mp3",
+      "relPath": "សម្លេងតួអង្គនីមួយៗ/4. តួកាចប្រុស/តួកាចប្រុស (4).mp3",
+      "category": "character-roles",
+      "categoryLabelEn": "Character Roles",
+      "categoryLabelKh": "សម្លេងតួអង្គនីមួយៗ",
+      "gender": "Male",
+      "nameEn": "Male Villain 04",
+      "nameKh": "តួកាចប្រុស ៤",
+      "seconds": 6.9,
+      "sizeBytes": 165888,
+      "sha256": "9ab3d1d8e0dfa077b964232dc4bd27245662ab2a6e496a72402078f3b33f1d04",
+      "downloadUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/4.%20%E1%9E%8F%E1%9E%BD%E1%9E%80%E1%9E%B6%E1%9E%85%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F/%E1%9E%8F%E1%9E%BD%E1%9E%80%E1%9E%B6%E1%9E%85%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F%20(4).mp3",
+      "streamUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/4.%20%E1%9E%8F%E1%9E%BD%E1%9E%80%E1%9E%B6%E1%9E%85%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F/%E1%9E%8F%E1%9E%BD%E1%9E%80%E1%9E%B6%E1%9E%85%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F%20(4).mp3",
+      "tags": [
+        {
+          "en": "Villain",
+          "kh": "តួកាចប្រុស"
+        },
+        {
+          "en": "Drama Pack",
+          "kh": "រឿងភាគ"
+        }
+      ]
+    },
+    {
+      "id": "role-male-villain-05",
+      "fileName": "តួកាចប្រុស (5).mp3",
+      "relPath": "សម្លេងតួអង្គនីមួយៗ/4. តួកាចប្រុស/តួកាចប្រុស (5).mp3",
+      "category": "character-roles",
+      "categoryLabelEn": "Character Roles",
+      "categoryLabelKh": "សម្លេងតួអង្គនីមួយៗ",
+      "gender": "Male",
+      "nameEn": "Male Villain 05",
+      "nameKh": "តួកាចប្រុស ៥",
+      "seconds": 9,
+      "sizeBytes": 216000,
+      "sha256": "e9c4a66109a0a4763c163d8bb5cf943f4a13b7c75924ef408b1da9fbf378e00c",
+      "downloadUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/4.%20%E1%9E%8F%E1%9E%BD%E1%9E%80%E1%9E%B6%E1%9E%85%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F/%E1%9E%8F%E1%9E%BD%E1%9E%80%E1%9E%B6%E1%9E%85%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F%20(5).mp3",
+      "streamUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/4.%20%E1%9E%8F%E1%9E%BD%E1%9E%80%E1%9E%B6%E1%9E%85%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F/%E1%9E%8F%E1%9E%BD%E1%9E%80%E1%9E%B6%E1%9E%85%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F%20(5).mp3",
+      "tags": [
+        {
+          "en": "Villain",
+          "kh": "តួកាចប្រុស"
+        },
+        {
+          "en": "Drama Pack",
+          "kh": "រឿងភាគ"
+        }
+      ]
+    },
+    {
+      "id": "role-tragic-man-01",
+      "fileName": "តួកំសត់ប្រុស (1).mp3",
+      "relPath": "សម្លេងតួអង្គនីមួយៗ/5. តួកំសត់ប្រុស/តួកំសត់ប្រុស (1).mp3",
+      "category": "character-roles",
+      "categoryLabelEn": "Character Roles",
+      "categoryLabelKh": "សម្លេងតួអង្គនីមួយៗ",
+      "gender": "Male",
+      "nameEn": "Tragic Man 01",
+      "nameKh": "តួកំសត់ប្រុស ១",
+      "seconds": 5.6,
+      "sizeBytes": 135360,
+      "sha256": "0f1d24d66d2df2126d6f1f1ac39155b56a413b941eab38334a6b40ba9a9bedb7",
+      "downloadUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/5.%20%E1%9E%8F%E1%9E%BD%E1%9E%80%E1%9F%86%E1%9E%9F%E1%9E%8F%E1%9F%8B%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F/%E1%9E%8F%E1%9E%BD%E1%9E%80%E1%9F%86%E1%9E%9F%E1%9E%8F%E1%9F%8B%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F%20(1).mp3",
+      "streamUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/5.%20%E1%9E%8F%E1%9E%BD%E1%9E%80%E1%9F%86%E1%9E%9F%E1%9E%8F%E1%9F%8B%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F/%E1%9E%8F%E1%9E%BD%E1%9E%80%E1%9F%86%E1%9E%9F%E1%9E%8F%E1%9F%8B%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F%20(1).mp3",
+      "tags": [
+        {
+          "en": "Tragic",
+          "kh": "តួកំសត់ប្រុស"
+        },
+        {
+          "en": "Drama Pack",
+          "kh": "រឿងភាគ"
+        }
+      ]
+    },
+    {
+      "id": "role-tragic-man-02",
+      "fileName": "តួកំសត់ប្រុស (2).mp3",
+      "relPath": "សម្លេងតួអង្គនីមួយៗ/5. តួកំសត់ប្រុស/តួកំសត់ប្រុស (2).mp3",
+      "category": "character-roles",
+      "categoryLabelEn": "Character Roles",
+      "categoryLabelKh": "សម្លេងតួអង្គនីមួយៗ",
+      "gender": "Male",
+      "nameEn": "Tragic Man 02",
+      "nameKh": "តួកំសត់ប្រុស ២",
+      "seconds": 7.2,
+      "sizeBytes": 173376,
+      "sha256": "67a4bf9d3c255d7cb6103657f2f58148f98ddab1f6bf82eeb15073c6d8a48c0d",
+      "downloadUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/5.%20%E1%9E%8F%E1%9E%BD%E1%9E%80%E1%9F%86%E1%9E%9F%E1%9E%8F%E1%9F%8B%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F/%E1%9E%8F%E1%9E%BD%E1%9E%80%E1%9F%86%E1%9E%9F%E1%9E%8F%E1%9F%8B%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F%20(2).mp3",
+      "streamUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/5.%20%E1%9E%8F%E1%9E%BD%E1%9E%80%E1%9F%86%E1%9E%9F%E1%9E%8F%E1%9F%8B%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F/%E1%9E%8F%E1%9E%BD%E1%9E%80%E1%9F%86%E1%9E%9F%E1%9E%8F%E1%9F%8B%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F%20(2).mp3",
+      "tags": [
+        {
+          "en": "Tragic",
+          "kh": "តួកំសត់ប្រុស"
+        },
+        {
+          "en": "Drama Pack",
+          "kh": "រឿងភាគ"
+        }
+      ]
+    },
+    {
+      "id": "role-tragic-man-03",
+      "fileName": "តួកំសត់ប្រុស (3).mp3",
+      "relPath": "សម្លេងតួអង្គនីមួយៗ/5. តួកំសត់ប្រុស/តួកំសត់ប្រុស (3).mp3",
+      "category": "character-roles",
+      "categoryLabelEn": "Character Roles",
+      "categoryLabelKh": "សម្លេងតួអង្គនីមួយៗ",
+      "gender": "Male",
+      "nameEn": "Tragic Man 03",
+      "nameKh": "តួកំសត់ប្រុស ៣",
+      "seconds": 7.4,
+      "sizeBytes": 177408,
+      "sha256": "31a1f3f6124bfbd5014ebeced4cb2b225d89bb117f75b68529e2aad241719a02",
+      "downloadUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/5.%20%E1%9E%8F%E1%9E%BD%E1%9E%80%E1%9F%86%E1%9E%9F%E1%9E%8F%E1%9F%8B%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F/%E1%9E%8F%E1%9E%BD%E1%9E%80%E1%9F%86%E1%9E%9F%E1%9E%8F%E1%9F%8B%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F%20(3).mp3",
+      "streamUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/5.%20%E1%9E%8F%E1%9E%BD%E1%9E%80%E1%9F%86%E1%9E%9F%E1%9E%8F%E1%9F%8B%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F/%E1%9E%8F%E1%9E%BD%E1%9E%80%E1%9F%86%E1%9E%9F%E1%9E%8F%E1%9F%8B%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F%20(3).mp3",
+      "tags": [
+        {
+          "en": "Tragic",
+          "kh": "តួកំសត់ប្រុស"
+        },
+        {
+          "en": "Drama Pack",
+          "kh": "រឿងភាគ"
+        }
+      ]
+    },
+    {
+      "id": "role-tragic-man-04",
+      "fileName": "តួកំសត់ប្រុស (4).mp3",
+      "relPath": "សម្លេងតួអង្គនីមួយៗ/5. តួកំសត់ប្រុស/តួកំសត់ប្រុស (4).mp3",
+      "category": "character-roles",
+      "categoryLabelEn": "Character Roles",
+      "categoryLabelKh": "សម្លេងតួអង្គនីមួយៗ",
+      "gender": "Male",
+      "nameEn": "Tragic Man 04",
+      "nameKh": "តួកំសត់ប្រុស ៤",
+      "seconds": 6.3,
+      "sizeBytes": 150336,
+      "sha256": "a1346acb36f5a607c084037592b5dba1c49b6f250bc92d20e60ea899ece326cc",
+      "downloadUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/5.%20%E1%9E%8F%E1%9E%BD%E1%9E%80%E1%9F%86%E1%9E%9F%E1%9E%8F%E1%9F%8B%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F/%E1%9E%8F%E1%9E%BD%E1%9E%80%E1%9F%86%E1%9E%9F%E1%9E%8F%E1%9F%8B%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F%20(4).mp3",
+      "streamUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/5.%20%E1%9E%8F%E1%9E%BD%E1%9E%80%E1%9F%86%E1%9E%9F%E1%9E%8F%E1%9F%8B%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F/%E1%9E%8F%E1%9E%BD%E1%9E%80%E1%9F%86%E1%9E%9F%E1%9E%8F%E1%9F%8B%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F%20(4).mp3",
+      "tags": [
+        {
+          "en": "Tragic",
+          "kh": "តួកំសត់ប្រុស"
+        },
+        {
+          "en": "Drama Pack",
+          "kh": "រឿងភាគ"
+        }
+      ]
+    },
+    {
+      "id": "role-tragic-man-05",
+      "fileName": "តួកំសត់ប្រុស (5).mp3",
+      "relPath": "សម្លេងតួអង្គនីមួយៗ/5. តួកំសត់ប្រុស/តួកំសត់ប្រុស (5).mp3",
+      "category": "character-roles",
+      "categoryLabelEn": "Character Roles",
+      "categoryLabelKh": "សម្លេងតួអង្គនីមួយៗ",
+      "gender": "Male",
+      "nameEn": "Tragic Man 05",
+      "nameKh": "តួកំសត់ប្រុស ៥",
+      "seconds": 7.7,
+      "sizeBytes": 184896,
+      "sha256": "d559a4d727e5bec78fb2b143425f81a1f2f68a6ae27e825cd1e03764ac2bed3f",
+      "downloadUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/5.%20%E1%9E%8F%E1%9E%BD%E1%9E%80%E1%9F%86%E1%9E%9F%E1%9E%8F%E1%9F%8B%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F/%E1%9E%8F%E1%9E%BD%E1%9E%80%E1%9F%86%E1%9E%9F%E1%9E%8F%E1%9F%8B%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F%20(5).mp3",
+      "streamUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/5.%20%E1%9E%8F%E1%9E%BD%E1%9E%80%E1%9F%86%E1%9E%9F%E1%9E%8F%E1%9F%8B%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F/%E1%9E%8F%E1%9E%BD%E1%9E%80%E1%9F%86%E1%9E%9F%E1%9E%8F%E1%9F%8B%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F%20(5).mp3",
+      "tags": [
+        {
+          "en": "Tragic",
+          "kh": "តួកំសត់ប្រុស"
+        },
+        {
+          "en": "Drama Pack",
+          "kh": "រឿងភាគ"
+        }
+      ]
+    },
+    {
+      "id": "role-crying-man-01",
+      "fileName": "តួយំប្រុស (1).mp3",
+      "relPath": "សម្លេងតួអង្គនីមួយៗ/6. តួយំប្រុស/តួយំប្រុស (1).mp3",
+      "category": "character-roles",
+      "categoryLabelEn": "Character Roles",
+      "categoryLabelKh": "សម្លេងតួអង្គនីមួយៗ",
+      "gender": "Male",
+      "nameEn": "Crying Man 01",
+      "nameKh": "តួយំប្រុស ១",
+      "seconds": 6.4,
+      "sizeBytes": 154368,
+      "sha256": "ec5824ea857ee651c6a100c3e56e79eed33c247ea7b10ffbeaba53faa2dd68d3",
+      "downloadUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/6.%20%E1%9E%8F%E1%9E%BD%E1%9E%99%E1%9F%86%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F/%E1%9E%8F%E1%9E%BD%E1%9E%99%E1%9F%86%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F%20(1).mp3",
+      "streamUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/6.%20%E1%9E%8F%E1%9E%BD%E1%9E%99%E1%9F%86%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F/%E1%9E%8F%E1%9E%BD%E1%9E%99%E1%9F%86%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F%20(1).mp3",
+      "tags": [
+        {
+          "en": "Crying",
+          "kh": "តួយំប្រុស"
+        },
+        {
+          "en": "Drama Pack",
+          "kh": "រឿងភាគ"
+        }
+      ]
+    },
+    {
+      "id": "role-crying-man-02",
+      "fileName": "តួយំប្រុស (2).mp3",
+      "relPath": "សម្លេងតួអង្គនីមួយៗ/6. តួយំប្រុស/តួយំប្រុស (2).mp3",
+      "category": "character-roles",
+      "categoryLabelEn": "Character Roles",
+      "categoryLabelKh": "សម្លេងតួអង្គនីមួយៗ",
+      "gender": "Male",
+      "nameEn": "Crying Man 02",
+      "nameKh": "តួយំប្រុស ២",
+      "seconds": 6.1,
+      "sizeBytes": 146880,
+      "sha256": "8ceba2bbdf75c45c3cbe6240315a654c9cf2994f100c7379ddf29c1112628912",
+      "downloadUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/6.%20%E1%9E%8F%E1%9E%BD%E1%9E%99%E1%9F%86%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F/%E1%9E%8F%E1%9E%BD%E1%9E%99%E1%9F%86%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F%20(2).mp3",
+      "streamUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/6.%20%E1%9E%8F%E1%9E%BD%E1%9E%99%E1%9F%86%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F/%E1%9E%8F%E1%9E%BD%E1%9E%99%E1%9F%86%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F%20(2).mp3",
+      "tags": [
+        {
+          "en": "Crying",
+          "kh": "តួយំប្រុស"
+        },
+        {
+          "en": "Drama Pack",
+          "kh": "រឿងភាគ"
+        }
+      ]
+    },
+    {
+      "id": "role-crying-man-03",
+      "fileName": "តួយំប្រុស (3).mp3",
+      "relPath": "សម្លេងតួអង្គនីមួយៗ/6. តួយំប្រុស/តួយំប្រុស (3).mp3",
+      "category": "character-roles",
+      "categoryLabelEn": "Character Roles",
+      "categoryLabelKh": "សម្លេងតួអង្គនីមួយៗ",
+      "gender": "Male",
+      "nameEn": "Crying Man 03",
+      "nameKh": "តួយំប្រុស ៣",
+      "seconds": 7.7,
+      "sizeBytes": 184896,
+      "sha256": "7157a0e82b63b8135649fff537ca66c981071f6f3a1855f9024e9810dff4fcd2",
+      "downloadUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/6.%20%E1%9E%8F%E1%9E%BD%E1%9E%99%E1%9F%86%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F/%E1%9E%8F%E1%9E%BD%E1%9E%99%E1%9F%86%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F%20(3).mp3",
+      "streamUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/6.%20%E1%9E%8F%E1%9E%BD%E1%9E%99%E1%9F%86%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F/%E1%9E%8F%E1%9E%BD%E1%9E%99%E1%9F%86%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F%20(3).mp3",
+      "tags": [
+        {
+          "en": "Crying",
+          "kh": "តួយំប្រុស"
+        },
+        {
+          "en": "Drama Pack",
+          "kh": "រឿងភាគ"
+        }
+      ]
+    },
+    {
+      "id": "role-crying-man-04",
+      "fileName": "តួយំប្រុស (4).mp3",
+      "relPath": "សម្លេងតួអង្គនីមួយៗ/6. តួយំប្រុស/តួយំប្រុស (4).mp3",
+      "category": "character-roles",
+      "categoryLabelEn": "Character Roles",
+      "categoryLabelKh": "សម្លេងតួអង្គនីមួយៗ",
+      "gender": "Male",
+      "nameEn": "Crying Man 04",
+      "nameKh": "តួយំប្រុស ៤",
+      "seconds": 5.3,
+      "sizeBytes": 127296,
+      "sha256": "788465687bb9c80a143ea4a1c3b3775a643193a824c4b428ed836297dd2b7aa3",
+      "downloadUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/6.%20%E1%9E%8F%E1%9E%BD%E1%9E%99%E1%9F%86%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F/%E1%9E%8F%E1%9E%BD%E1%9E%99%E1%9F%86%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F%20(4).mp3",
+      "streamUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/6.%20%E1%9E%8F%E1%9E%BD%E1%9E%99%E1%9F%86%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F/%E1%9E%8F%E1%9E%BD%E1%9E%99%E1%9F%86%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F%20(4).mp3",
+      "tags": [
+        {
+          "en": "Crying",
+          "kh": "តួយំប្រុស"
+        },
+        {
+          "en": "Drama Pack",
+          "kh": "រឿងភាគ"
+        }
+      ]
+    },
+    {
+      "id": "role-crying-man-05",
+      "fileName": "តួយំប្រុស (5).mp3",
+      "relPath": "សម្លេងតួអង្គនីមួយៗ/6. តួយំប្រុស/តួយំប្រុស (5).mp3",
+      "category": "character-roles",
+      "categoryLabelEn": "Character Roles",
+      "categoryLabelKh": "សម្លេងតួអង្គនីមួយៗ",
+      "gender": "Male",
+      "nameEn": "Crying Man 05",
+      "nameKh": "តួយំប្រុស ៥",
+      "seconds": 7.9,
+      "sizeBytes": 188928,
+      "sha256": "a83feb92e99331061030b571ca4549f45787deb9dd332ec994179eacb34ebbc3",
+      "downloadUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/6.%20%E1%9E%8F%E1%9E%BD%E1%9E%99%E1%9F%86%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F/%E1%9E%8F%E1%9E%BD%E1%9E%99%E1%9F%86%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F%20(5).mp3",
+      "streamUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/6.%20%E1%9E%8F%E1%9E%BD%E1%9E%99%E1%9F%86%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F/%E1%9E%8F%E1%9E%BD%E1%9E%99%E1%9F%86%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F%20(5).mp3",
+      "tags": [
+        {
+          "en": "Crying",
+          "kh": "តួយំប្រុស"
+        },
+        {
+          "en": "Drama Pack",
+          "kh": "រឿងភាគ"
+        }
+      ]
+    },
+    {
+      "id": "role-young-boy-01",
+      "fileName": "ក្មេងប្រុស (1).mp3",
+      "relPath": "សម្លេងតួអង្គនីមួយៗ/7. តួក្មេងប្រុស/ក្មេងប្រុស (1).mp3",
+      "category": "character-roles",
+      "categoryLabelEn": "Character Roles",
+      "categoryLabelKh": "សម្លេងតួអង្គនីមួយៗ",
+      "gender": "Male",
+      "nameEn": "Young Boy 01",
+      "nameKh": "តួក្មេងប្រុស ១",
+      "seconds": 8.4,
+      "sizeBytes": 200448,
+      "sha256": "501331c15c34e636a61afa385983f4c9137a0b620323f467686533753c533e94",
+      "downloadUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/7.%20%E1%9E%8F%E1%9E%BD%E1%9E%80%E1%9F%92%E1%9E%98%E1%9F%81%E1%9E%84%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F/%E1%9E%80%E1%9F%92%E1%9E%98%E1%9F%81%E1%9E%84%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F%20(1).mp3",
+      "streamUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/7.%20%E1%9E%8F%E1%9E%BD%E1%9E%80%E1%9F%92%E1%9E%98%E1%9F%81%E1%9E%84%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F/%E1%9E%80%E1%9F%92%E1%9E%98%E1%9F%81%E1%9E%84%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F%20(1).mp3",
+      "tags": [
+        {
+          "en": "Boy",
+          "kh": "តួក្មេងប្រុស"
+        },
+        {
+          "en": "Drama Pack",
+          "kh": "រឿងភាគ"
+        }
+      ]
+    },
+    {
+      "id": "role-young-boy-02",
+      "fileName": "ក្មេងប្រុស (2).mp3",
+      "relPath": "សម្លេងតួអង្គនីមួយៗ/7. តួក្មេងប្រុស/ក្មេងប្រុស (2).mp3",
+      "category": "character-roles",
+      "categoryLabelEn": "Character Roles",
+      "categoryLabelKh": "សម្លេងតួអង្គនីមួយៗ",
+      "gender": "Male",
+      "nameEn": "Young Boy 02",
+      "nameKh": "តួក្មេងប្រុស ២",
+      "seconds": 6.1,
+      "sizeBytes": 146880,
+      "sha256": "daad0cd735c9aeb22c04bb854e7c4bd7834f5d2a03dacaffdd01f16800684f17",
+      "downloadUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/7.%20%E1%9E%8F%E1%9E%BD%E1%9E%80%E1%9F%92%E1%9E%98%E1%9F%81%E1%9E%84%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F/%E1%9E%80%E1%9F%92%E1%9E%98%E1%9F%81%E1%9E%84%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F%20(2).mp3",
+      "streamUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/7.%20%E1%9E%8F%E1%9E%BD%E1%9E%80%E1%9F%92%E1%9E%98%E1%9F%81%E1%9E%84%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F/%E1%9E%80%E1%9F%92%E1%9E%98%E1%9F%81%E1%9E%84%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F%20(2).mp3",
+      "tags": [
+        {
+          "en": "Boy",
+          "kh": "តួក្មេងប្រុស"
+        },
+        {
+          "en": "Drama Pack",
+          "kh": "រឿងភាគ"
+        }
+      ]
+    },
+    {
+      "id": "role-young-boy-03",
+      "fileName": "ក្មេងប្រុស (3).mp3",
+      "relPath": "សម្លេងតួអង្គនីមួយៗ/7. តួក្មេងប្រុស/ក្មេងប្រុស (3).mp3",
+      "category": "character-roles",
+      "categoryLabelEn": "Character Roles",
+      "categoryLabelKh": "សម្លេងតួអង្គនីមួយៗ",
+      "gender": "Male",
+      "nameEn": "Young Boy 03",
+      "nameKh": "តួក្មេងប្រុស ៣",
+      "seconds": 6,
+      "sizeBytes": 142848,
+      "sha256": "8431f5eeebe9619f12b9f62be7ab0979f1e6e167409f1d6acde1205962a1fa16",
+      "downloadUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/7.%20%E1%9E%8F%E1%9E%BD%E1%9E%80%E1%9F%92%E1%9E%98%E1%9F%81%E1%9E%84%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F/%E1%9E%80%E1%9F%92%E1%9E%98%E1%9F%81%E1%9E%84%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F%20(3).mp3",
+      "streamUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/7.%20%E1%9E%8F%E1%9E%BD%E1%9E%80%E1%9F%92%E1%9E%98%E1%9F%81%E1%9E%84%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F/%E1%9E%80%E1%9F%92%E1%9E%98%E1%9F%81%E1%9E%84%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F%20(3).mp3",
+      "tags": [
+        {
+          "en": "Boy",
+          "kh": "តួក្មេងប្រុស"
+        },
+        {
+          "en": "Drama Pack",
+          "kh": "រឿងភាគ"
+        }
+      ]
+    },
+    {
+      "id": "role-young-boy-04",
+      "fileName": "ក្មេងប្រុស (4).mp3",
+      "relPath": "សម្លេងតួអង្គនីមួយៗ/7. តួក្មេងប្រុស/ក្មេងប្រុស (4).mp3",
+      "category": "character-roles",
+      "categoryLabelEn": "Character Roles",
+      "categoryLabelKh": "សម្លេងតួអង្គនីមួយៗ",
+      "gender": "Male",
+      "nameEn": "Young Boy 04",
+      "nameKh": "តួក្មេងប្រុស ៤",
+      "seconds": 5,
+      "sizeBytes": 119808,
+      "sha256": "3d109ddfe30c3a86e98c693c566f45bfad052c1b1b0f16fbd13f382947553fea",
+      "downloadUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/7.%20%E1%9E%8F%E1%9E%BD%E1%9E%80%E1%9F%92%E1%9E%98%E1%9F%81%E1%9E%84%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F/%E1%9E%80%E1%9F%92%E1%9E%98%E1%9F%81%E1%9E%84%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F%20(4).mp3",
+      "streamUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/7.%20%E1%9E%8F%E1%9E%BD%E1%9E%80%E1%9F%92%E1%9E%98%E1%9F%81%E1%9E%84%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F/%E1%9E%80%E1%9F%92%E1%9E%98%E1%9F%81%E1%9E%84%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F%20(4).mp3",
+      "tags": [
+        {
+          "en": "Boy",
+          "kh": "តួក្មេងប្រុស"
+        },
+        {
+          "en": "Drama Pack",
+          "kh": "រឿងភាគ"
+        }
+      ]
+    },
+    {
+      "id": "role-young-boy-05",
+      "fileName": "ក្មេងប្រុស (5).mp3",
+      "relPath": "សម្លេងតួអង្គនីមួយៗ/7. តួក្មេងប្រុស/ក្មេងប្រុស (5).mp3",
+      "category": "character-roles",
+      "categoryLabelEn": "Character Roles",
+      "categoryLabelKh": "សម្លេងតួអង្គនីមួយៗ",
+      "gender": "Male",
+      "nameEn": "Young Boy 05",
+      "nameKh": "តួក្មេងប្រុស ៥",
+      "seconds": 8.2,
+      "sizeBytes": 196416,
+      "sha256": "9ecffabb5b3ec6f82f9385c4664396c9b5ac173425f07d16704c83f9e5caa37b",
+      "downloadUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/7.%20%E1%9E%8F%E1%9E%BD%E1%9E%80%E1%9F%92%E1%9E%98%E1%9F%81%E1%9E%84%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F/%E1%9E%80%E1%9F%92%E1%9E%98%E1%9F%81%E1%9E%84%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F%20(5).mp3",
+      "streamUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/7.%20%E1%9E%8F%E1%9E%BD%E1%9E%80%E1%9F%92%E1%9E%98%E1%9F%81%E1%9E%84%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F/%E1%9E%80%E1%9F%92%E1%9E%98%E1%9F%81%E1%9E%84%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F%20(5).mp3",
+      "tags": [
+        {
+          "en": "Boy",
+          "kh": "តួក្មេងប្រុស"
+        },
+        {
+          "en": "Drama Pack",
+          "kh": "រឿងភាគ"
+        }
+      ]
+    },
+    {
+      "id": "role-grandpa-01",
+      "fileName": "តា (1).mp3",
+      "relPath": "សម្លេងតួអង្គនីមួយៗ/8. តួតា/តា (1).mp3",
+      "category": "character-roles",
+      "categoryLabelEn": "Character Roles",
+      "categoryLabelKh": "សម្លេងតួអង្គនីមួយៗ",
+      "gender": "Male",
+      "nameEn": "Grandpa Role 01",
+      "nameKh": "តួតា ១",
+      "seconds": 10.8,
+      "sizeBytes": 258048,
+      "sha256": "cb0f972f45bdc504b36c9db211ee721d0431632f375ebd7f9b7e7821b9373045",
+      "downloadUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/8.%20%E1%9E%8F%E1%9E%BD%E1%9E%8F%E1%9E%B6/%E1%9E%8F%E1%9E%B6%20(1).mp3",
+      "streamUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/8.%20%E1%9E%8F%E1%9E%BD%E1%9E%8F%E1%9E%B6/%E1%9E%8F%E1%9E%B6%20(1).mp3",
+      "tags": [
+        {
+          "en": "Grandpa",
+          "kh": "តួតា"
+        },
+        {
+          "en": "Drama Pack",
+          "kh": "រឿងភាគ"
+        }
+      ]
+    },
+    {
+      "id": "role-grandpa-02",
+      "fileName": "តា (2).mp3",
+      "relPath": "សម្លេងតួអង្គនីមួយៗ/8. តួតា/តា (2).mp3",
+      "category": "character-roles",
+      "categoryLabelEn": "Character Roles",
+      "categoryLabelKh": "សម្លេងតួអង្គនីមួយៗ",
+      "gender": "Male",
+      "nameEn": "Grandpa Role 02",
+      "nameKh": "តួតា ២",
+      "seconds": 6.7,
+      "sizeBytes": 161856,
+      "sha256": "c73501cd4a604e6faa98caddd0841a3c6564f95c743f210c50cf858621a2e611",
+      "downloadUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/8.%20%E1%9E%8F%E1%9E%BD%E1%9E%8F%E1%9E%B6/%E1%9E%8F%E1%9E%B6%20(2).mp3",
+      "streamUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/8.%20%E1%9E%8F%E1%9E%BD%E1%9E%8F%E1%9E%B6/%E1%9E%8F%E1%9E%B6%20(2).mp3",
+      "tags": [
+        {
+          "en": "Grandpa",
+          "kh": "តួតា"
+        },
+        {
+          "en": "Drama Pack",
+          "kh": "រឿងភាគ"
+        }
+      ]
+    },
+    {
+      "id": "role-grandpa-03",
+      "fileName": "តា (3).mp3",
+      "relPath": "សម្លេងតួអង្គនីមួយៗ/8. តួតា/តា (3).mp3",
+      "category": "character-roles",
+      "categoryLabelEn": "Character Roles",
+      "categoryLabelKh": "សម្លេងតួអង្គនីមួយៗ",
+      "gender": "Male",
+      "nameEn": "Grandpa Role 03",
+      "nameKh": "តួតា ៣",
+      "seconds": 6.4,
+      "sizeBytes": 154368,
+      "sha256": "eac5685bc9732268fdece0a12b4e4de0e42cb807008b71a6f2661b2f68e2c18c",
+      "downloadUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/8.%20%E1%9E%8F%E1%9E%BD%E1%9E%8F%E1%9E%B6/%E1%9E%8F%E1%9E%B6%20(3).mp3",
+      "streamUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/8.%20%E1%9E%8F%E1%9E%BD%E1%9E%8F%E1%9E%B6/%E1%9E%8F%E1%9E%B6%20(3).mp3",
+      "tags": [
+        {
+          "en": "Grandpa",
+          "kh": "តួតា"
+        },
+        {
+          "en": "Drama Pack",
+          "kh": "រឿងភាគ"
+        }
+      ]
+    },
+    {
+      "id": "role-grandpa-04",
+      "fileName": "តា (4).mp3",
+      "relPath": "សម្លេងតួអង្គនីមួយៗ/8. តួតា/តា (4).mp3",
+      "category": "character-roles",
+      "categoryLabelEn": "Character Roles",
+      "categoryLabelKh": "សម្លេងតួអង្គនីមួយៗ",
+      "gender": "Male",
+      "nameEn": "Grandpa Role 04",
+      "nameKh": "តួតា ៤",
+      "seconds": 8.8,
+      "sizeBytes": 211968,
+      "sha256": "5c3f185b512b2afb307abc87e5b66d31636c2de615ade67a1e4efe4e262adcda",
+      "downloadUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/8.%20%E1%9E%8F%E1%9E%BD%E1%9E%8F%E1%9E%B6/%E1%9E%8F%E1%9E%B6%20(4).mp3",
+      "streamUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/8.%20%E1%9E%8F%E1%9E%BD%E1%9E%8F%E1%9E%B6/%E1%9E%8F%E1%9E%B6%20(4).mp3",
+      "tags": [
+        {
+          "en": "Grandpa",
+          "kh": "តួតា"
+        },
+        {
+          "en": "Drama Pack",
+          "kh": "រឿងភាគ"
+        }
+      ]
+    },
+    {
+      "id": "role-grandpa-05",
+      "fileName": "តា (5).mp3",
+      "relPath": "សម្លេងតួអង្គនីមួយៗ/8. តួតា/តា (5).mp3",
+      "category": "character-roles",
+      "categoryLabelEn": "Character Roles",
+      "categoryLabelKh": "សម្លេងតួអង្គនីមួយៗ",
+      "gender": "Male",
+      "nameEn": "Grandpa Role 05",
+      "nameKh": "តួតា ៥",
+      "seconds": 9.3,
+      "sizeBytes": 223488,
+      "sha256": "1739d6401026185e37c9842662ebf4db8eacaefc8db335f54c40db6a784756b4",
+      "downloadUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/8.%20%E1%9E%8F%E1%9E%BD%E1%9E%8F%E1%9E%B6/%E1%9E%8F%E1%9E%B6%20(5).mp3",
+      "streamUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/8.%20%E1%9E%8F%E1%9E%BD%E1%9E%8F%E1%9E%B6/%E1%9E%8F%E1%9E%B6%20(5).mp3",
+      "tags": [
+        {
+          "en": "Grandpa",
+          "kh": "តួតា"
+        },
+        {
+          "en": "Drama Pack",
+          "kh": "រឿងភាគ"
+        }
+      ]
+    },
+    {
+      "id": "role-father-01",
+      "fileName": "តួឪពុក (1).mp3",
+      "relPath": "សម្លេងតួអង្គនីមួយៗ/9. តួឪពុក/តួឪពុក (1).mp3",
+      "category": "character-roles",
+      "categoryLabelEn": "Character Roles",
+      "categoryLabelKh": "សម្លេងតួអង្គនីមួយៗ",
+      "gender": "Male",
+      "nameEn": "Father Role 01",
+      "nameKh": "តួឪពុក ១",
+      "seconds": 6.3,
+      "sizeBytes": 150336,
+      "sha256": "4c15ebb9fb039b25a7ccb6e0336179295b7fdd1b7a0c7f8b094b4f6885e37124",
+      "downloadUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/9.%20%E1%9E%8F%E1%9E%BD%E1%9E%AA%E1%9E%96%E1%9E%BB%E1%9E%80/%E1%9E%8F%E1%9E%BD%E1%9E%AA%E1%9E%96%E1%9E%BB%E1%9E%80%20(1).mp3",
+      "streamUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/9.%20%E1%9E%8F%E1%9E%BD%E1%9E%AA%E1%9E%96%E1%9E%BB%E1%9E%80/%E1%9E%8F%E1%9E%BD%E1%9E%AA%E1%9E%96%E1%9E%BB%E1%9E%80%20(1).mp3",
+      "tags": [
+        {
+          "en": "Father",
+          "kh": "តួឪពុក"
+        },
+        {
+          "en": "Drama Pack",
+          "kh": "រឿងភាគ"
+        }
+      ]
+    },
+    {
+      "id": "role-father-02",
+      "fileName": "តួឪពុក (2).mp3",
+      "relPath": "សម្លេងតួអង្គនីមួយៗ/9. តួឪពុក/តួឪពុក (2).mp3",
+      "category": "character-roles",
+      "categoryLabelEn": "Character Roles",
+      "categoryLabelKh": "សម្លេងតួអង្គនីមួយៗ",
+      "gender": "Male",
+      "nameEn": "Father Role 02",
+      "nameKh": "តួឪពុក ២",
+      "seconds": 5.6,
+      "sizeBytes": 135360,
+      "sha256": "a5957cfd4d371fe0c4dd954f57348b671788a2a18d08ac5309ade2ea4cb99cae",
+      "downloadUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/9.%20%E1%9E%8F%E1%9E%BD%E1%9E%AA%E1%9E%96%E1%9E%BB%E1%9E%80/%E1%9E%8F%E1%9E%BD%E1%9E%AA%E1%9E%96%E1%9E%BB%E1%9E%80%20(2).mp3",
+      "streamUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/9.%20%E1%9E%8F%E1%9E%BD%E1%9E%AA%E1%9E%96%E1%9E%BB%E1%9E%80/%E1%9E%8F%E1%9E%BD%E1%9E%AA%E1%9E%96%E1%9E%BB%E1%9E%80%20(2).mp3",
+      "tags": [
+        {
+          "en": "Father",
+          "kh": "តួឪពុក"
+        },
+        {
+          "en": "Drama Pack",
+          "kh": "រឿងភាគ"
+        }
+      ]
+    },
+    {
+      "id": "role-father-03",
+      "fileName": "តួឪពុក (3).mp3",
+      "relPath": "សម្លេងតួអង្គនីមួយៗ/9. តួឪពុក/តួឪពុក (3).mp3",
+      "category": "character-roles",
+      "categoryLabelEn": "Character Roles",
+      "categoryLabelKh": "សម្លេងតួអង្គនីមួយៗ",
+      "gender": "Male",
+      "nameEn": "Father Role 03",
+      "nameKh": "តួឪពុក ៣",
+      "seconds": 7.4,
+      "sizeBytes": 177408,
+      "sha256": "e4f0a4bdf336d66acc141a2254d48e7cc22a34ab52e9809aaca8e300c061fbff",
+      "downloadUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/9.%20%E1%9E%8F%E1%9E%BD%E1%9E%AA%E1%9E%96%E1%9E%BB%E1%9E%80/%E1%9E%8F%E1%9E%BD%E1%9E%AA%E1%9E%96%E1%9E%BB%E1%9E%80%20(3).mp3",
+      "streamUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/9.%20%E1%9E%8F%E1%9E%BD%E1%9E%AA%E1%9E%96%E1%9E%BB%E1%9E%80/%E1%9E%8F%E1%9E%BD%E1%9E%AA%E1%9E%96%E1%9E%BB%E1%9E%80%20(3).mp3",
+      "tags": [
+        {
+          "en": "Father",
+          "kh": "តួឪពុក"
+        },
+        {
+          "en": "Drama Pack",
+          "kh": "រឿងភាគ"
+        }
+      ]
+    },
+    {
+      "id": "role-father-04",
+      "fileName": "តួឪពុក (4).mp3",
+      "relPath": "សម្លេងតួអង្គនីមួយៗ/9. តួឪពុក/តួឪពុក (4).mp3",
+      "category": "character-roles",
+      "categoryLabelEn": "Character Roles",
+      "categoryLabelKh": "សម្លេងតួអង្គនីមួយៗ",
+      "gender": "Male",
+      "nameEn": "Father Role 04",
+      "nameKh": "តួឪពុក ៤",
+      "seconds": 8.4,
+      "sizeBytes": 200448,
+      "sha256": "d6c9151d17ab98a3dda4a588542a256ffb7e4bc0545cc68123d549090aeab3c2",
+      "downloadUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/9.%20%E1%9E%8F%E1%9E%BD%E1%9E%AA%E1%9E%96%E1%9E%BB%E1%9E%80/%E1%9E%8F%E1%9E%BD%E1%9E%AA%E1%9E%96%E1%9E%BB%E1%9E%80%20(4).mp3",
+      "streamUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/9.%20%E1%9E%8F%E1%9E%BD%E1%9E%AA%E1%9E%96%E1%9E%BB%E1%9E%80/%E1%9E%8F%E1%9E%BD%E1%9E%AA%E1%9E%96%E1%9E%BB%E1%9E%80%20(4).mp3",
+      "tags": [
+        {
+          "en": "Father",
+          "kh": "តួឪពុក"
+        },
+        {
+          "en": "Drama Pack",
+          "kh": "រឿងភាគ"
+        }
+      ]
+    },
+    {
+      "id": "role-father-05",
+      "fileName": "តួឪពុក (5).mp3",
+      "relPath": "សម្លេងតួអង្គនីមួយៗ/9. តួឪពុក/តួឪពុក (5).mp3",
+      "category": "character-roles",
+      "categoryLabelEn": "Character Roles",
+      "categoryLabelKh": "សម្លេងតួអង្គនីមួយៗ",
+      "gender": "Male",
+      "nameEn": "Father Role 05",
+      "nameKh": "តួឪពុក ៥",
+      "seconds": 5.6,
+      "sizeBytes": 135360,
+      "sha256": "f3c4a486a58b33ed4338e354e8f319e19c89e2c2d4a482f3912109647f297f8d",
+      "downloadUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/9.%20%E1%9E%8F%E1%9E%BD%E1%9E%AA%E1%9E%96%E1%9E%BB%E1%9E%80/%E1%9E%8F%E1%9E%BD%E1%9E%AA%E1%9E%96%E1%9E%BB%E1%9E%80%20(5).mp3",
+      "streamUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/9.%20%E1%9E%8F%E1%9E%BD%E1%9E%AA%E1%9E%96%E1%9E%BB%E1%9E%80/%E1%9E%8F%E1%9E%BD%E1%9E%AA%E1%9E%96%E1%9E%BB%E1%9E%80%20(5).mp3",
+      "tags": [
+        {
+          "en": "Father",
+          "kh": "តួឪពុក"
+        },
+        {
+          "en": "Drama Pack",
+          "kh": "រឿងភាគ"
+        }
+      ]
+    },
+    {
+      "id": "role-male-servant-01",
+      "fileName": "តួអ្នកបំរើប្រុស (1).mp3",
+      "relPath": "សម្លេងតួអង្គនីមួយៗ/10. តួអ្នកបំរើប្រុស/តួអ្នកបំរើប្រុស (1).mp3",
+      "category": "character-roles",
+      "categoryLabelEn": "Character Roles",
+      "categoryLabelKh": "សម្លេងតួអង្គនីមួយៗ",
+      "gender": "Male",
+      "nameEn": "Male Servant 01",
+      "nameKh": "តួអ្នកបំរើប្រុស ១",
+      "seconds": 6.7,
+      "sizeBytes": 161856,
+      "sha256": "b7c64676ac18ddf6d106a7b7329c373ad1cbe21dd216bddd23348fb9c777c486",
+      "downloadUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/10.%20%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9F%92%E1%9E%93%E1%9E%80%E1%9E%94%E1%9F%86%E1%9E%9A%E1%9E%BE%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F/%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9F%92%E1%9E%93%E1%9E%80%E1%9E%94%E1%9F%86%E1%9E%9A%E1%9E%BE%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F%20(1).mp3",
+      "streamUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/10.%20%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9F%92%E1%9E%93%E1%9E%80%E1%9E%94%E1%9F%86%E1%9E%9A%E1%9E%BE%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F/%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9F%92%E1%9E%93%E1%9E%80%E1%9E%94%E1%9F%86%E1%9E%9A%E1%9E%BE%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F%20(1).mp3",
+      "tags": [
+        {
+          "en": "Servant",
+          "kh": "អ្នកបំរើប្រុស"
+        },
+        {
+          "en": "Drama Pack",
+          "kh": "រឿងភាគ"
+        }
+      ]
+    },
+    {
+      "id": "role-male-servant-02",
+      "fileName": "តួអ្នកបំរើប្រុស (2).mp3",
+      "relPath": "សម្លេងតួអង្គនីមួយៗ/10. តួអ្នកបំរើប្រុស/តួអ្នកបំរើប្រុស (2).mp3",
+      "category": "character-roles",
+      "categoryLabelEn": "Character Roles",
+      "categoryLabelKh": "សម្លេងតួអង្គនីមួយៗ",
+      "gender": "Male",
+      "nameEn": "Male Servant 02",
+      "nameKh": "តួអ្នកបំរើប្រុស ២",
+      "seconds": 7.9,
+      "sizeBytes": 188928,
+      "sha256": "00160c93eab9debd96c40deb501752aad1b2ff08c332d131c21781e4ad13cb19",
+      "downloadUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/10.%20%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9F%92%E1%9E%93%E1%9E%80%E1%9E%94%E1%9F%86%E1%9E%9A%E1%9E%BE%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F/%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9F%92%E1%9E%93%E1%9E%80%E1%9E%94%E1%9F%86%E1%9E%9A%E1%9E%BE%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F%20(2).mp3",
+      "streamUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/10.%20%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9F%92%E1%9E%93%E1%9E%80%E1%9E%94%E1%9F%86%E1%9E%9A%E1%9E%BE%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F/%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9F%92%E1%9E%93%E1%9E%80%E1%9E%94%E1%9F%86%E1%9E%9A%E1%9E%BE%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F%20(2).mp3",
+      "tags": [
+        {
+          "en": "Servant",
+          "kh": "អ្នកបំរើប្រុស"
+        },
+        {
+          "en": "Drama Pack",
+          "kh": "រឿងភាគ"
+        }
+      ]
+    },
+    {
+      "id": "role-male-servant-03",
+      "fileName": "តួអ្នកបំរើប្រុស (3).mp3",
+      "relPath": "សម្លេងតួអង្គនីមួយៗ/10. តួអ្នកបំរើប្រុស/តួអ្នកបំរើប្រុស (3).mp3",
+      "category": "character-roles",
+      "categoryLabelEn": "Character Roles",
+      "categoryLabelKh": "សម្លេងតួអង្គនីមួយៗ",
+      "gender": "Male",
+      "nameEn": "Male Servant 03",
+      "nameKh": "តួអ្នកបំរើប្រុស ៣",
+      "seconds": 4.8,
+      "sizeBytes": 115776,
+      "sha256": "2f9bb23782035fa6a8c0e6ef820ac4a39a31444ae3b4eb6bf052ca9b4a85afd6",
+      "downloadUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/10.%20%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9F%92%E1%9E%93%E1%9E%80%E1%9E%94%E1%9F%86%E1%9E%9A%E1%9E%BE%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F/%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9F%92%E1%9E%93%E1%9E%80%E1%9E%94%E1%9F%86%E1%9E%9A%E1%9E%BE%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F%20(3).mp3",
+      "streamUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/10.%20%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9F%92%E1%9E%93%E1%9E%80%E1%9E%94%E1%9F%86%E1%9E%9A%E1%9E%BE%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F/%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9F%92%E1%9E%93%E1%9E%80%E1%9E%94%E1%9F%86%E1%9E%9A%E1%9E%BE%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F%20(3).mp3",
+      "tags": [
+        {
+          "en": "Servant",
+          "kh": "អ្នកបំរើប្រុស"
+        },
+        {
+          "en": "Drama Pack",
+          "kh": "រឿងភាគ"
+        }
+      ]
+    },
+    {
+      "id": "role-male-servant-04",
+      "fileName": "តួអ្នកបំរើប្រុស (4).mp3",
+      "relPath": "សម្លេងតួអង្គនីមួយៗ/10. តួអ្នកបំរើប្រុស/តួអ្នកបំរើប្រុស (4).mp3",
+      "category": "character-roles",
+      "categoryLabelEn": "Character Roles",
+      "categoryLabelKh": "សម្លេងតួអង្គនីមួយៗ",
+      "gender": "Male",
+      "nameEn": "Male Servant 04",
+      "nameKh": "តួអ្នកបំរើប្រុស ៤",
+      "seconds": 5.3,
+      "sizeBytes": 127296,
+      "sha256": "2178f20ee402ccb23abfa6048b9f154f0efbcedf0a82d810895e3d0b039fa5f4",
+      "downloadUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/10.%20%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9F%92%E1%9E%93%E1%9E%80%E1%9E%94%E1%9F%86%E1%9E%9A%E1%9E%BE%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F/%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9F%92%E1%9E%93%E1%9E%80%E1%9E%94%E1%9F%86%E1%9E%9A%E1%9E%BE%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F%20(4).mp3",
+      "streamUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/10.%20%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9F%92%E1%9E%93%E1%9E%80%E1%9E%94%E1%9F%86%E1%9E%9A%E1%9E%BE%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F/%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9F%92%E1%9E%93%E1%9E%80%E1%9E%94%E1%9F%86%E1%9E%9A%E1%9E%BE%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F%20(4).mp3",
+      "tags": [
+        {
+          "en": "Servant",
+          "kh": "អ្នកបំរើប្រុស"
+        },
+        {
+          "en": "Drama Pack",
+          "kh": "រឿងភាគ"
+        }
+      ]
+    },
+    {
+      "id": "role-male-servant-05",
+      "fileName": "តួអ្នកបំរើប្រុស (5).mp3",
+      "relPath": "សម្លេងតួអង្គនីមួយៗ/10. តួអ្នកបំរើប្រុស/តួអ្នកបំរើប្រុស (5).mp3",
+      "category": "character-roles",
+      "categoryLabelEn": "Character Roles",
+      "categoryLabelKh": "សម្លេងតួអង្គនីមួយៗ",
+      "gender": "Male",
+      "nameEn": "Male Servant 05",
+      "nameKh": "តួអ្នកបំរើប្រុស ៥",
+      "seconds": 7.7,
+      "sizeBytes": 184896,
+      "sha256": "b51aac8a9a749368c8f7266980d568eb7b6eb9b2c4ced0c4007a4d9f7abf5327",
+      "downloadUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/10.%20%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9F%92%E1%9E%93%E1%9E%80%E1%9E%94%E1%9F%86%E1%9E%9A%E1%9E%BE%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F/%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9F%92%E1%9E%93%E1%9E%80%E1%9E%94%E1%9F%86%E1%9E%9A%E1%9E%BE%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F%20(5).mp3",
+      "streamUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/10.%20%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9F%92%E1%9E%93%E1%9E%80%E1%9E%94%E1%9F%86%E1%9E%9A%E1%9E%BE%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F/%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9F%92%E1%9E%93%E1%9E%80%E1%9E%94%E1%9F%86%E1%9E%9A%E1%9E%BE%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%BB%E1%9E%9F%20(5).mp3",
+      "tags": [
+        {
+          "en": "Servant",
+          "kh": "អ្នកបំរើប្រុស"
+        },
+        {
+          "en": "Drama Pack",
+          "kh": "រឿងភាគ"
+        }
+      ]
+    },
+    {
+      "id": "role-female-lead-01",
+      "fileName": "តួឯកស្រី (1).mp3",
+      "relPath": "សម្លេងតួអង្គនីមួយៗ/11. តួឯកស្រី/តួឯកស្រី (1).mp3",
+      "category": "character-roles",
+      "categoryLabelEn": "Character Roles",
+      "categoryLabelKh": "សម្លេងតួអង្គនីមួយៗ",
+      "gender": "Female",
+      "nameEn": "Female Lead 01",
+      "nameKh": "តួឯកស្រី ១",
+      "seconds": 6.1,
+      "sizeBytes": 146880,
+      "sha256": "c8799290fa56424f929aa5781006c51a8fb9b36cdc455c657b514aa745241943",
+      "downloadUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/11.%20%E1%9E%8F%E1%9E%BD%E1%9E%AF%E1%9E%80%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8/%E1%9E%8F%E1%9E%BD%E1%9E%AF%E1%9E%80%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8%20(1).mp3",
+      "streamUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/11.%20%E1%9E%8F%E1%9E%BD%E1%9E%AF%E1%9E%80%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8/%E1%9E%8F%E1%9E%BD%E1%9E%AF%E1%9E%80%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8%20(1).mp3",
+      "tags": [
+        {
+          "en": "Female Lead",
+          "kh": "តួឯកស្រី"
+        },
+        {
+          "en": "Drama Pack",
+          "kh": "រឿងភាគ"
+        }
+      ]
+    },
+    {
+      "id": "role-female-lead-02",
+      "fileName": "តួឯកស្រី (2).mp3",
+      "relPath": "សម្លេងតួអង្គនីមួយៗ/11. តួឯកស្រី/តួឯកស្រី (2).mp3",
+      "category": "character-roles",
+      "categoryLabelEn": "Character Roles",
+      "categoryLabelKh": "សម្លេងតួអង្គនីមួយៗ",
+      "gender": "Female",
+      "nameEn": "Female Lead 02",
+      "nameKh": "តួឯកស្រី ២",
+      "seconds": 8.4,
+      "sizeBytes": 200448,
+      "sha256": "ea4a3b1ba5cf02d6156a2def82bc22c0e7f82acfeff2e20fc37241b461a57c4d",
+      "downloadUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/11.%20%E1%9E%8F%E1%9E%BD%E1%9E%AF%E1%9E%80%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8/%E1%9E%8F%E1%9E%BD%E1%9E%AF%E1%9E%80%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8%20(2).mp3",
+      "streamUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/11.%20%E1%9E%8F%E1%9E%BD%E1%9E%AF%E1%9E%80%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8/%E1%9E%8F%E1%9E%BD%E1%9E%AF%E1%9E%80%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8%20(2).mp3",
+      "tags": [
+        {
+          "en": "Female Lead",
+          "kh": "តួឯកស្រី"
+        },
+        {
+          "en": "Drama Pack",
+          "kh": "រឿងភាគ"
+        }
+      ]
+    },
+    {
+      "id": "role-female-lead-03",
+      "fileName": "តួឯកស្រី (3).mp3",
+      "relPath": "សម្លេងតួអង្គនីមួយៗ/11. តួឯកស្រី/តួឯកស្រី (3).mp3",
+      "category": "character-roles",
+      "categoryLabelEn": "Character Roles",
+      "categoryLabelKh": "សម្លេងតួអង្គនីមួយៗ",
+      "gender": "Female",
+      "nameEn": "Female Lead 03",
+      "nameKh": "តួឯកស្រី ៣",
+      "seconds": 7.7,
+      "sizeBytes": 184896,
+      "sha256": "3fc7b500ce06f0e2ba4f082c58c915b5e1f442b21df650e69117c0a46bec0542",
+      "downloadUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/11.%20%E1%9E%8F%E1%9E%BD%E1%9E%AF%E1%9E%80%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8/%E1%9E%8F%E1%9E%BD%E1%9E%AF%E1%9E%80%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8%20(3).mp3",
+      "streamUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/11.%20%E1%9E%8F%E1%9E%BD%E1%9E%AF%E1%9E%80%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8/%E1%9E%8F%E1%9E%BD%E1%9E%AF%E1%9E%80%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8%20(3).mp3",
+      "tags": [
+        {
+          "en": "Female Lead",
+          "kh": "តួឯកស្រី"
+        },
+        {
+          "en": "Drama Pack",
+          "kh": "រឿងភាគ"
+        }
+      ]
+    },
+    {
+      "id": "role-female-lead-04",
+      "fileName": "តួឯកស្រី (4).mp3",
+      "relPath": "សម្លេងតួអង្គនីមួយៗ/11. តួឯកស្រី/តួឯកស្រី (4).mp3",
+      "category": "character-roles",
+      "categoryLabelEn": "Character Roles",
+      "categoryLabelKh": "សម្លេងតួអង្គនីមួយៗ",
+      "gender": "Female",
+      "nameEn": "Female Lead 04",
+      "nameKh": "តួឯកស្រី ៤",
+      "seconds": 8.2,
+      "sizeBytes": 196416,
+      "sha256": "a1bca120fe70962899bf6471c8361ab6272beb1515c939fed487f0bc517407af",
+      "downloadUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/11.%20%E1%9E%8F%E1%9E%BD%E1%9E%AF%E1%9E%80%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8/%E1%9E%8F%E1%9E%BD%E1%9E%AF%E1%9E%80%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8%20(4).mp3",
+      "streamUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/11.%20%E1%9E%8F%E1%9E%BD%E1%9E%AF%E1%9E%80%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8/%E1%9E%8F%E1%9E%BD%E1%9E%AF%E1%9E%80%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8%20(4).mp3",
+      "tags": [
+        {
+          "en": "Female Lead",
+          "kh": "តួឯកស្រី"
+        },
+        {
+          "en": "Drama Pack",
+          "kh": "រឿងភាគ"
+        }
+      ]
+    },
+    {
+      "id": "role-female-lead-05",
+      "fileName": "តួឯកស្រី (5).mp3",
+      "relPath": "សម្លេងតួអង្គនីមួយៗ/11. តួឯកស្រី/តួឯកស្រី (5).mp3",
+      "category": "character-roles",
+      "categoryLabelEn": "Character Roles",
+      "categoryLabelKh": "សម្លេងតួអង្គនីមួយៗ",
+      "gender": "Female",
+      "nameEn": "Female Lead 05",
+      "nameKh": "តួឯកស្រី ៥",
+      "seconds": 8.4,
+      "sizeBytes": 200448,
+      "sha256": "147229ceabef8b1269a772bb79e71960ac946a793ea15e6fbc74d92694d777c6",
+      "downloadUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/11.%20%E1%9E%8F%E1%9E%BD%E1%9E%AF%E1%9E%80%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8/%E1%9E%8F%E1%9E%BD%E1%9E%AF%E1%9E%80%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8%20(5).mp3",
+      "streamUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/11.%20%E1%9E%8F%E1%9E%BD%E1%9E%AF%E1%9E%80%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8/%E1%9E%8F%E1%9E%BD%E1%9E%AF%E1%9E%80%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8%20(5).mp3",
+      "tags": [
+        {
+          "en": "Female Lead",
+          "kh": "តួឯកស្រី"
+        },
+        {
+          "en": "Drama Pack",
+          "kh": "រឿងភាគ"
+        }
+      ]
+    },
+    {
+      "id": "role-female-lead-06",
+      "fileName": "តួឯកស្រី (6).mp3",
+      "relPath": "សម្លេងតួអង្គនីមួយៗ/11. តួឯកស្រី/តួឯកស្រី (6).mp3",
+      "category": "character-roles",
+      "categoryLabelEn": "Character Roles",
+      "categoryLabelKh": "សម្លេងតួអង្គនីមួយៗ",
+      "gender": "Female",
+      "nameEn": "Female Lead 06",
+      "nameKh": "តួឯកស្រី ៦",
+      "seconds": 6.4,
+      "sizeBytes": 154368,
+      "sha256": "718849b85cbbb9e02221d2906eb6238b5cbf48672b04df53f54f39592d5e5b73",
+      "downloadUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/11.%20%E1%9E%8F%E1%9E%BD%E1%9E%AF%E1%9E%80%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8/%E1%9E%8F%E1%9E%BD%E1%9E%AF%E1%9E%80%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8%20(6).mp3",
+      "streamUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/11.%20%E1%9E%8F%E1%9E%BD%E1%9E%AF%E1%9E%80%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8/%E1%9E%8F%E1%9E%BD%E1%9E%AF%E1%9E%80%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8%20(6).mp3",
+      "tags": [
+        {
+          "en": "Female Lead",
+          "kh": "តួឯកស្រី"
+        },
+        {
+          "en": "Drama Pack",
+          "kh": "រឿងភាគ"
+        }
+      ]
+    },
+    {
+      "id": "role-female-lead-07",
+      "fileName": "តួឯកស្រី (7).mp3",
+      "relPath": "សម្លេងតួអង្គនីមួយៗ/11. តួឯកស្រី/តួឯកស្រី (7).mp3",
+      "category": "character-roles",
+      "categoryLabelEn": "Character Roles",
+      "categoryLabelKh": "សម្លេងតួអង្គនីមួយៗ",
+      "gender": "Female",
+      "nameEn": "Female Lead 07",
+      "nameKh": "តួឯកស្រី ៧",
+      "seconds": 9.3,
+      "sizeBytes": 223488,
+      "sha256": "82ba4c60da626c34460c5cfa11d181dd9f01c55ab9660f1f25a03c3ab54b03d1",
+      "downloadUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/11.%20%E1%9E%8F%E1%9E%BD%E1%9E%AF%E1%9E%80%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8/%E1%9E%8F%E1%9E%BD%E1%9E%AF%E1%9E%80%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8%20(7).mp3",
+      "streamUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/11.%20%E1%9E%8F%E1%9E%BD%E1%9E%AF%E1%9E%80%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8/%E1%9E%8F%E1%9E%BD%E1%9E%AF%E1%9E%80%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8%20(7).mp3",
+      "tags": [
+        {
+          "en": "Female Lead",
+          "kh": "តួឯកស្រី"
+        },
+        {
+          "en": "Drama Pack",
+          "kh": "រឿងភាគ"
+        }
+      ]
+    },
+    {
+      "id": "role-female-support-01",
+      "fileName": "តួរង_ស្រី (1).mp3",
+      "relPath": "សម្លេងតួអង្គនីមួយៗ/12. តួរងស្រី/តួរង_ស្រី (1).mp3",
+      "category": "character-roles",
+      "categoryLabelEn": "Character Roles",
+      "categoryLabelKh": "សម្លេងតួអង្គនីមួយៗ",
+      "gender": "Female",
+      "nameEn": "Female Support 01",
+      "nameKh": "តួរងស្រី ១",
+      "seconds": 6.4,
+      "sizeBytes": 154368,
+      "sha256": "c56d9479f10f8821010a0ed95a403f5032d28fe6a8e229ca576cf45d8247979d",
+      "downloadUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/12.%20%E1%9E%8F%E1%9E%BD%E1%9E%9A%E1%9E%84%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8/%E1%9E%8F%E1%9E%BD%E1%9E%9A%E1%9E%84_%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8%20(1).mp3",
+      "streamUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/12.%20%E1%9E%8F%E1%9E%BD%E1%9E%9A%E1%9E%84%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8/%E1%9E%8F%E1%9E%BD%E1%9E%9A%E1%9E%84_%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8%20(1).mp3",
+      "tags": [
+        {
+          "en": "Support",
+          "kh": "តួរងស្រី"
+        },
+        {
+          "en": "Drama Pack",
+          "kh": "រឿងភាគ"
+        }
+      ]
+    },
+    {
+      "id": "role-female-support-02",
+      "fileName": "តួរង_ស្រី (2).mp3",
+      "relPath": "សម្លេងតួអង្គនីមួយៗ/12. តួរងស្រី/តួរង_ស្រី (2).mp3",
+      "category": "character-roles",
+      "categoryLabelEn": "Character Roles",
+      "categoryLabelKh": "សម្លេងតួអង្គនីមួយៗ",
+      "gender": "Female",
+      "nameEn": "Female Support 02",
+      "nameKh": "តួរងស្រី ២",
+      "seconds": 6.7,
+      "sizeBytes": 161856,
+      "sha256": "0874e325eb3d14efbdfecd4e46a7b6a66c4d3450d06f6e8182ae10e293d470cd",
+      "downloadUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/12.%20%E1%9E%8F%E1%9E%BD%E1%9E%9A%E1%9E%84%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8/%E1%9E%8F%E1%9E%BD%E1%9E%9A%E1%9E%84_%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8%20(2).mp3",
+      "streamUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/12.%20%E1%9E%8F%E1%9E%BD%E1%9E%9A%E1%9E%84%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8/%E1%9E%8F%E1%9E%BD%E1%9E%9A%E1%9E%84_%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8%20(2).mp3",
+      "tags": [
+        {
+          "en": "Support",
+          "kh": "តួរងស្រី"
+        },
+        {
+          "en": "Drama Pack",
+          "kh": "រឿងភាគ"
+        }
+      ]
+    },
+    {
+      "id": "role-female-support-03",
+      "fileName": "តួរង_ស្រី (3).mp3",
+      "relPath": "សម្លេងតួអង្គនីមួយៗ/12. តួរងស្រី/តួរង_ស្រី (3).mp3",
+      "category": "character-roles",
+      "categoryLabelEn": "Character Roles",
+      "categoryLabelKh": "សម្លេងតួអង្គនីមួយៗ",
+      "gender": "Female",
+      "nameEn": "Female Support 03",
+      "nameKh": "តួរងស្រី ៣",
+      "seconds": 6.7,
+      "sizeBytes": 161856,
+      "sha256": "eb38747be6530c9fbe2d6cd1d54fc46e5dbeb25efdee25c8ab164e82a95627f8",
+      "downloadUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/12.%20%E1%9E%8F%E1%9E%BD%E1%9E%9A%E1%9E%84%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8/%E1%9E%8F%E1%9E%BD%E1%9E%9A%E1%9E%84_%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8%20(3).mp3",
+      "streamUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/12.%20%E1%9E%8F%E1%9E%BD%E1%9E%9A%E1%9E%84%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8/%E1%9E%8F%E1%9E%BD%E1%9E%9A%E1%9E%84_%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8%20(3).mp3",
+      "tags": [
+        {
+          "en": "Support",
+          "kh": "តួរងស្រី"
+        },
+        {
+          "en": "Drama Pack",
+          "kh": "រឿងភាគ"
+        }
+      ]
+    },
+    {
+      "id": "role-female-support-04",
+      "fileName": "តួរង_ស្រី (4).mp3",
+      "relPath": "សម្លេងតួអង្គនីមួយៗ/12. តួរងស្រី/តួរង_ស្រី (4).mp3",
+      "category": "character-roles",
+      "categoryLabelEn": "Character Roles",
+      "categoryLabelKh": "សម្លេងតួអង្គនីមួយៗ",
+      "gender": "Female",
+      "nameEn": "Female Support 04",
+      "nameKh": "តួរងស្រី ៤",
+      "seconds": 6.7,
+      "sizeBytes": 161856,
+      "sha256": "c5496a05f61b2f7efe4c10aa1c3a9dd52bf7ccc4eac754e5bae8829fbd585ed6",
+      "downloadUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/12.%20%E1%9E%8F%E1%9E%BD%E1%9E%9A%E1%9E%84%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8/%E1%9E%8F%E1%9E%BD%E1%9E%9A%E1%9E%84_%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8%20(4).mp3",
+      "streamUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/12.%20%E1%9E%8F%E1%9E%BD%E1%9E%9A%E1%9E%84%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8/%E1%9E%8F%E1%9E%BD%E1%9E%9A%E1%9E%84_%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8%20(4).mp3",
+      "tags": [
+        {
+          "en": "Support",
+          "kh": "តួរងស្រី"
+        },
+        {
+          "en": "Drama Pack",
+          "kh": "រឿងភាគ"
+        }
+      ]
+    },
+    {
+      "id": "role-female-support-05",
+      "fileName": "តួរង_ស្រី (5).mp3",
+      "relPath": "សម្លេងតួអង្គនីមួយៗ/12. តួរងស្រី/តួរង_ស្រី (5).mp3",
+      "category": "character-roles",
+      "categoryLabelEn": "Character Roles",
+      "categoryLabelKh": "សម្លេងតួអង្គនីមួយៗ",
+      "gender": "Female",
+      "nameEn": "Female Support 05",
+      "nameKh": "តួរងស្រី ៥",
+      "seconds": 7.6,
+      "sizeBytes": 181440,
+      "sha256": "31744f990a8f293aecc0608858c33d94a7ff14cb2f77274af14220e195939934",
+      "downloadUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/12.%20%E1%9E%8F%E1%9E%BD%E1%9E%9A%E1%9E%84%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8/%E1%9E%8F%E1%9E%BD%E1%9E%9A%E1%9E%84_%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8%20(5).mp3",
+      "streamUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/12.%20%E1%9E%8F%E1%9E%BD%E1%9E%9A%E1%9E%84%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8/%E1%9E%8F%E1%9E%BD%E1%9E%9A%E1%9E%84_%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8%20(5).mp3",
+      "tags": [
+        {
+          "en": "Support",
+          "kh": "តួរងស្រី"
+        },
+        {
+          "en": "Drama Pack",
+          "kh": "រឿងភាគ"
+        }
+      ]
+    },
+    {
+      "id": "role-mature-woman-01",
+      "fileName": "តួស្រីវ័យចំណាស់ (1).mp3",
+      "relPath": "សម្លេងតួអង្គនីមួយៗ/13. តួស្រីវ័យចំណាស់/តួស្រីវ័យចំណាស់ (1).mp3",
+      "category": "character-roles",
+      "categoryLabelEn": "Character Roles",
+      "categoryLabelKh": "សម្លេងតួអង្គនីមួយៗ",
+      "gender": "Female",
+      "nameEn": "Mature Woman 01",
+      "nameKh": "តួស្រីវ័យចំណាស់ ១",
+      "seconds": 6.1,
+      "sizeBytes": 146880,
+      "sha256": "27f7f899744848b5cd8ae0a3d021ab17048f6e1fd73f1cd38af39b2a66cca6bd",
+      "downloadUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/13.%20%E1%9E%8F%E1%9E%BD%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8%E1%9E%9C%E1%9F%90%E1%9E%99%E1%9E%85%E1%9F%86%E1%9E%8E%E1%9E%B6%E1%9E%9F%E1%9F%8B/%E1%9E%8F%E1%9E%BD%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8%E1%9E%9C%E1%9F%90%E1%9E%99%E1%9E%85%E1%9F%86%E1%9E%8E%E1%9E%B6%E1%9E%9F%E1%9F%8B%20(1).mp3",
+      "streamUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/13.%20%E1%9E%8F%E1%9E%BD%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8%E1%9E%9C%E1%9F%90%E1%9E%99%E1%9E%85%E1%9F%86%E1%9E%8E%E1%9E%B6%E1%9E%9F%E1%9F%8B/%E1%9E%8F%E1%9E%BD%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8%E1%9E%9C%E1%9F%90%E1%9E%99%E1%9E%85%E1%9F%86%E1%9E%8E%E1%9E%B6%E1%9E%9F%E1%9F%8B%20(1).mp3",
+      "tags": [
+        {
+          "en": "Mature",
+          "kh": "វ័យចំណាស់"
+        },
+        {
+          "en": "Drama Pack",
+          "kh": "រឿងភាគ"
+        }
+      ]
+    },
+    {
+      "id": "role-mature-woman-02",
+      "fileName": "តួស្រីវ័យចំណាស់ (2).mp3",
+      "relPath": "សម្លេងតួអង្គនីមួយៗ/13. តួស្រីវ័យចំណាស់/តួស្រីវ័យចំណាស់ (2).mp3",
+      "category": "character-roles",
+      "categoryLabelEn": "Character Roles",
+      "categoryLabelKh": "សម្លេងតួអង្គនីមួយៗ",
+      "gender": "Female",
+      "nameEn": "Mature Woman 02",
+      "nameKh": "តួស្រីវ័យចំណាស់ ២",
+      "seconds": 6.7,
+      "sizeBytes": 161856,
+      "sha256": "b19f2cb8dfecc15caa5573c0f56e93f65e1966c9aaf1918fbcc1aded89d765fc",
+      "downloadUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/13.%20%E1%9E%8F%E1%9E%BD%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8%E1%9E%9C%E1%9F%90%E1%9E%99%E1%9E%85%E1%9F%86%E1%9E%8E%E1%9E%B6%E1%9E%9F%E1%9F%8B/%E1%9E%8F%E1%9E%BD%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8%E1%9E%9C%E1%9F%90%E1%9E%99%E1%9E%85%E1%9F%86%E1%9E%8E%E1%9E%B6%E1%9E%9F%E1%9F%8B%20(2).mp3",
+      "streamUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/13.%20%E1%9E%8F%E1%9E%BD%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8%E1%9E%9C%E1%9F%90%E1%9E%99%E1%9E%85%E1%9F%86%E1%9E%8E%E1%9E%B6%E1%9E%9F%E1%9F%8B/%E1%9E%8F%E1%9E%BD%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8%E1%9E%9C%E1%9F%90%E1%9E%99%E1%9E%85%E1%9F%86%E1%9E%8E%E1%9E%B6%E1%9E%9F%E1%9F%8B%20(2).mp3",
+      "tags": [
+        {
+          "en": "Mature",
+          "kh": "វ័យចំណាស់"
+        },
+        {
+          "en": "Drama Pack",
+          "kh": "រឿងភាគ"
+        }
+      ]
+    },
+    {
+      "id": "role-mature-woman-03",
+      "fileName": "តួស្រីវ័យចំណាស់ (3).mp3",
+      "relPath": "សម្លេងតួអង្គនីមួយៗ/13. តួស្រីវ័យចំណាស់/តួស្រីវ័យចំណាស់ (3).mp3",
+      "category": "character-roles",
+      "categoryLabelEn": "Character Roles",
+      "categoryLabelKh": "សម្លេងតួអង្គនីមួយៗ",
+      "gender": "Female",
+      "nameEn": "Mature Woman 03",
+      "nameKh": "តួស្រីវ័យចំណាស់ ៣",
+      "seconds": 5.8,
+      "sizeBytes": 138816,
+      "sha256": "58d566231e74d7a6d774ef1ced105d1c5ad2cf5ca6ab5b73937667c2d0b02243",
+      "downloadUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/13.%20%E1%9E%8F%E1%9E%BD%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8%E1%9E%9C%E1%9F%90%E1%9E%99%E1%9E%85%E1%9F%86%E1%9E%8E%E1%9E%B6%E1%9E%9F%E1%9F%8B/%E1%9E%8F%E1%9E%BD%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8%E1%9E%9C%E1%9F%90%E1%9E%99%E1%9E%85%E1%9F%86%E1%9E%8E%E1%9E%B6%E1%9E%9F%E1%9F%8B%20(3).mp3",
+      "streamUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/13.%20%E1%9E%8F%E1%9E%BD%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8%E1%9E%9C%E1%9F%90%E1%9E%99%E1%9E%85%E1%9F%86%E1%9E%8E%E1%9E%B6%E1%9E%9F%E1%9F%8B/%E1%9E%8F%E1%9E%BD%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8%E1%9E%9C%E1%9F%90%E1%9E%99%E1%9E%85%E1%9F%86%E1%9E%8E%E1%9E%B6%E1%9E%9F%E1%9F%8B%20(3).mp3",
+      "tags": [
+        {
+          "en": "Mature",
+          "kh": "វ័យចំណាស់"
+        },
+        {
+          "en": "Drama Pack",
+          "kh": "រឿងភាគ"
+        }
+      ]
+    },
+    {
+      "id": "role-mature-woman-04",
+      "fileName": "តួស្រីវ័យចំណាស់ (4).mp3",
+      "relPath": "សម្លេងតួអង្គនីមួយៗ/13. តួស្រីវ័យចំណាស់/តួស្រីវ័យចំណាស់ (4).mp3",
+      "category": "character-roles",
+      "categoryLabelEn": "Character Roles",
+      "categoryLabelKh": "សម្លេងតួអង្គនីមួយៗ",
+      "gender": "Female",
+      "nameEn": "Mature Woman 04",
+      "nameKh": "តួស្រីវ័យចំណាស់ ៤",
+      "seconds": 6.3,
+      "sizeBytes": 150336,
+      "sha256": "710f120bd71424120eaf393c3b40c62bfb6def8a7a041279345d4f3f6eee64c4",
+      "downloadUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/13.%20%E1%9E%8F%E1%9E%BD%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8%E1%9E%9C%E1%9F%90%E1%9E%99%E1%9E%85%E1%9F%86%E1%9E%8E%E1%9E%B6%E1%9E%9F%E1%9F%8B/%E1%9E%8F%E1%9E%BD%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8%E1%9E%9C%E1%9F%90%E1%9E%99%E1%9E%85%E1%9F%86%E1%9E%8E%E1%9E%B6%E1%9E%9F%E1%9F%8B%20(4).mp3",
+      "streamUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/13.%20%E1%9E%8F%E1%9E%BD%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8%E1%9E%9C%E1%9F%90%E1%9E%99%E1%9E%85%E1%9F%86%E1%9E%8E%E1%9E%B6%E1%9E%9F%E1%9F%8B/%E1%9E%8F%E1%9E%BD%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8%E1%9E%9C%E1%9F%90%E1%9E%99%E1%9E%85%E1%9F%86%E1%9E%8E%E1%9E%B6%E1%9E%9F%E1%9F%8B%20(4).mp3",
+      "tags": [
+        {
+          "en": "Mature",
+          "kh": "វ័យចំណាស់"
+        },
+        {
+          "en": "Drama Pack",
+          "kh": "រឿងភាគ"
+        }
+      ]
+    },
+    {
+      "id": "role-mature-woman-05",
+      "fileName": "តួស្រីវ័យចំណាស់ (5).mp3",
+      "relPath": "សម្លេងតួអង្គនីមួយៗ/13. តួស្រីវ័យចំណាស់/តួស្រីវ័យចំណាស់ (5).mp3",
+      "category": "character-roles",
+      "categoryLabelEn": "Character Roles",
+      "categoryLabelKh": "សម្លេងតួអង្គនីមួយៗ",
+      "gender": "Female",
+      "nameEn": "Mature Woman 05",
+      "nameKh": "តួស្រីវ័យចំណាស់ ៥",
+      "seconds": 8.2,
+      "sizeBytes": 196416,
+      "sha256": "04f804deb5e4f51787fd885cf4808d6bd15ba1cee242e3fd7f578be91a515b75",
+      "downloadUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/13.%20%E1%9E%8F%E1%9E%BD%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8%E1%9E%9C%E1%9F%90%E1%9E%99%E1%9E%85%E1%9F%86%E1%9E%8E%E1%9E%B6%E1%9E%9F%E1%9F%8B/%E1%9E%8F%E1%9E%BD%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8%E1%9E%9C%E1%9F%90%E1%9E%99%E1%9E%85%E1%9F%86%E1%9E%8E%E1%9E%B6%E1%9E%9F%E1%9F%8B%20(5).mp3",
+      "streamUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/13.%20%E1%9E%8F%E1%9E%BD%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8%E1%9E%9C%E1%9F%90%E1%9E%99%E1%9E%85%E1%9F%86%E1%9E%8E%E1%9E%B6%E1%9E%9F%E1%9F%8B/%E1%9E%8F%E1%9E%BD%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8%E1%9E%9C%E1%9F%90%E1%9E%99%E1%9E%85%E1%9F%86%E1%9E%8E%E1%9E%B6%E1%9E%9F%E1%9F%8B%20(5).mp3",
+      "tags": [
+        {
+          "en": "Mature",
+          "kh": "វ័យចំណាស់"
+        },
+        {
+          "en": "Drama Pack",
+          "kh": "រឿងភាគ"
+        }
+      ]
+    },
+    {
+      "id": "role-female-villain-01",
+      "fileName": "តួកាចស្រី (1).mp3",
+      "relPath": "សម្លេងតួអង្គនីមួយៗ/14. តួកាចស្រី/តួកាចស្រី (1).mp3",
+      "category": "character-roles",
+      "categoryLabelEn": "Character Roles",
+      "categoryLabelKh": "សម្លេងតួអង្គនីមួយៗ",
+      "gender": "Female",
+      "nameEn": "Female Villain 01",
+      "nameKh": "តួកាចស្រី ១",
+      "seconds": 7.9,
+      "sizeBytes": 188928,
+      "sha256": "1f89128590d905ce7f961e5a0e45201cd2e98ae54911719fc834e90d563a95fa",
+      "downloadUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/14.%20%E1%9E%8F%E1%9E%BD%E1%9E%80%E1%9E%B6%E1%9E%85%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8/%E1%9E%8F%E1%9E%BD%E1%9E%80%E1%9E%B6%E1%9E%85%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8%20(1).mp3",
+      "streamUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/14.%20%E1%9E%8F%E1%9E%BD%E1%9E%80%E1%9E%B6%E1%9E%85%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8/%E1%9E%8F%E1%9E%BD%E1%9E%80%E1%9E%B6%E1%9E%85%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8%20(1).mp3",
+      "tags": [
+        {
+          "en": "Villain",
+          "kh": "តួកាចស្រី"
+        },
+        {
+          "en": "Drama Pack",
+          "kh": "រឿងភាគ"
+        }
+      ]
+    },
+    {
+      "id": "role-female-villain-02",
+      "fileName": "តួកាចស្រី (2).mp3",
+      "relPath": "សម្លេងតួអង្គនីមួយៗ/14. តួកាចស្រី/តួកាចស្រី (2).mp3",
+      "category": "character-roles",
+      "categoryLabelEn": "Character Roles",
+      "categoryLabelKh": "សម្លេងតួអង្គនីមួយៗ",
+      "gender": "Female",
+      "nameEn": "Female Villain 02",
+      "nameKh": "តួកាចស្រី ២",
+      "seconds": 6.1,
+      "sizeBytes": 146880,
+      "sha256": "eacb9c92e75cfb249819e55fd9cd70a28ab47065a7a5ef8b5a37ca8fa833e13e",
+      "downloadUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/14.%20%E1%9E%8F%E1%9E%BD%E1%9E%80%E1%9E%B6%E1%9E%85%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8/%E1%9E%8F%E1%9E%BD%E1%9E%80%E1%9E%B6%E1%9E%85%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8%20(2).mp3",
+      "streamUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/14.%20%E1%9E%8F%E1%9E%BD%E1%9E%80%E1%9E%B6%E1%9E%85%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8/%E1%9E%8F%E1%9E%BD%E1%9E%80%E1%9E%B6%E1%9E%85%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8%20(2).mp3",
+      "tags": [
+        {
+          "en": "Villain",
+          "kh": "តួកាចស្រី"
+        },
+        {
+          "en": "Drama Pack",
+          "kh": "រឿងភាគ"
+        }
+      ]
+    },
+    {
+      "id": "role-female-villain-03",
+      "fileName": "តួកាចស្រី (3).mp3",
+      "relPath": "សម្លេងតួអង្គនីមួយៗ/14. តួកាចស្រី/តួកាចស្រី (3).mp3",
+      "category": "character-roles",
+      "categoryLabelEn": "Character Roles",
+      "categoryLabelKh": "សម្លេងតួអង្គនីមួយៗ",
+      "gender": "Female",
+      "nameEn": "Female Villain 03",
+      "nameKh": "តួកាចស្រី ៣",
+      "seconds": 7.4,
+      "sizeBytes": 177408,
+      "sha256": "a46d465391fd01d09895306cac62275b7a116cb21795733733d14df0ffec277f",
+      "downloadUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/14.%20%E1%9E%8F%E1%9E%BD%E1%9E%80%E1%9E%B6%E1%9E%85%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8/%E1%9E%8F%E1%9E%BD%E1%9E%80%E1%9E%B6%E1%9E%85%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8%20(3).mp3",
+      "streamUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/14.%20%E1%9E%8F%E1%9E%BD%E1%9E%80%E1%9E%B6%E1%9E%85%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8/%E1%9E%8F%E1%9E%BD%E1%9E%80%E1%9E%B6%E1%9E%85%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8%20(3).mp3",
+      "tags": [
+        {
+          "en": "Villain",
+          "kh": "តួកាចស្រី"
+        },
+        {
+          "en": "Drama Pack",
+          "kh": "រឿងភាគ"
+        }
+      ]
+    },
+    {
+      "id": "role-female-villain-04",
+      "fileName": "តួកាចស្រី (4).mp3",
+      "relPath": "សម្លេងតួអង្គនីមួយៗ/14. តួកាចស្រី/តួកាចស្រី (4).mp3",
+      "category": "character-roles",
+      "categoryLabelEn": "Character Roles",
+      "categoryLabelKh": "សម្លេងតួអង្គនីមួយៗ",
+      "gender": "Female",
+      "nameEn": "Female Villain 04",
+      "nameKh": "តួកាចស្រី ៤",
+      "seconds": 7.6,
+      "sizeBytes": 181440,
+      "sha256": "fc57a860cd5c257070bc2a9bb54af5037b334215ee58b6e1fe343b4eef0d19c5",
+      "downloadUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/14.%20%E1%9E%8F%E1%9E%BD%E1%9E%80%E1%9E%B6%E1%9E%85%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8/%E1%9E%8F%E1%9E%BD%E1%9E%80%E1%9E%B6%E1%9E%85%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8%20(4).mp3",
+      "streamUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/14.%20%E1%9E%8F%E1%9E%BD%E1%9E%80%E1%9E%B6%E1%9E%85%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8/%E1%9E%8F%E1%9E%BD%E1%9E%80%E1%9E%B6%E1%9E%85%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8%20(4).mp3",
+      "tags": [
+        {
+          "en": "Villain",
+          "kh": "តួកាចស្រី"
+        },
+        {
+          "en": "Drama Pack",
+          "kh": "រឿងភាគ"
+        }
+      ]
+    },
+    {
+      "id": "role-female-villain-05",
+      "fileName": "តួកាចស្រី (5).mp3",
+      "relPath": "សម្លេងតួអង្គនីមួយៗ/14. តួកាចស្រី/តួកាចស្រី (5).mp3",
+      "category": "character-roles",
+      "categoryLabelEn": "Character Roles",
+      "categoryLabelKh": "សម្លេងតួអង្គនីមួយៗ",
+      "gender": "Female",
+      "nameEn": "Female Villain 05",
+      "nameKh": "តួកាចស្រី ៥",
+      "seconds": 9.5,
+      "sizeBytes": 227520,
+      "sha256": "07c564a3a1d7f5fa26ad25722d375409993c7024b0679787f86d9ff58d4a1f07",
+      "downloadUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/14.%20%E1%9E%8F%E1%9E%BD%E1%9E%80%E1%9E%B6%E1%9E%85%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8/%E1%9E%8F%E1%9E%BD%E1%9E%80%E1%9E%B6%E1%9E%85%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8%20(5).mp3",
+      "streamUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/14.%20%E1%9E%8F%E1%9E%BD%E1%9E%80%E1%9E%B6%E1%9E%85%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8/%E1%9E%8F%E1%9E%BD%E1%9E%80%E1%9E%B6%E1%9E%85%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8%20(5).mp3",
+      "tags": [
+        {
+          "en": "Villain",
+          "kh": "តួកាចស្រី"
+        },
+        {
+          "en": "Drama Pack",
+          "kh": "រឿងភាគ"
+        }
+      ]
+    },
+    {
+      "id": "role-tragic-woman-01",
+      "fileName": "តួអាក្រក់_ស្រី (23).mp3",
+      "relPath": "សម្លេងតួអង្គនីមួយៗ/15. តួកំសត់ស្រី/តួអាក្រក់_ស្រី (23).mp3",
+      "category": "character-roles",
+      "categoryLabelEn": "Character Roles",
+      "categoryLabelKh": "សម្លេងតួអង្គនីមួយៗ",
+      "gender": "Female",
+      "nameEn": "Tragic Woman 01",
+      "nameKh": "តួកំសត់ស្រី ១",
+      "seconds": 8.4,
+      "sizeBytes": 200448,
+      "sha256": "b3146efcaf5654e6423dddd2c33d7e6ba0469244ebe943b1324bc3f88d0b18d3",
+      "downloadUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/15.%20%E1%9E%8F%E1%9E%BD%E1%9E%80%E1%9F%86%E1%9E%9F%E1%9E%8F%E1%9F%8B%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8/%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%B6%E1%9E%80%E1%9F%92%E1%9E%9A%E1%9E%80%E1%9F%8B_%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8%20(23).mp3",
+      "streamUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/15.%20%E1%9E%8F%E1%9E%BD%E1%9E%80%E1%9F%86%E1%9E%9F%E1%9E%8F%E1%9F%8B%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8/%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%B6%E1%9E%80%E1%9F%92%E1%9E%9A%E1%9E%80%E1%9F%8B_%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8%20(23).mp3",
+      "tags": [
+        {
+          "en": "Tragic",
+          "kh": "តួកំសត់ស្រី"
+        },
+        {
+          "en": "Drama Pack",
+          "kh": "រឿងភាគ"
+        }
+      ]
+    },
+    {
+      "id": "role-tragic-woman-02",
+      "fileName": "តួអាក្រក់_ស្រី (40).mp3",
+      "relPath": "សម្លេងតួអង្គនីមួយៗ/15. តួកំសត់ស្រី/តួអាក្រក់_ស្រី (40).mp3",
+      "category": "character-roles",
+      "categoryLabelEn": "Character Roles",
+      "categoryLabelKh": "សម្លេងតួអង្គនីមួយៗ",
+      "gender": "Female",
+      "nameEn": "Tragic Woman 02",
+      "nameKh": "តួកំសត់ស្រី ២",
+      "seconds": 7.6,
+      "sizeBytes": 181440,
+      "sha256": "32bef5de01b336bde9afee12f0ce6d4fa4d9556e054fe23b394c5dd2648fd454",
+      "downloadUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/15.%20%E1%9E%8F%E1%9E%BD%E1%9E%80%E1%9F%86%E1%9E%9F%E1%9E%8F%E1%9F%8B%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8/%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%B6%E1%9E%80%E1%9F%92%E1%9E%9A%E1%9E%80%E1%9F%8B_%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8%20(40).mp3",
+      "streamUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/15.%20%E1%9E%8F%E1%9E%BD%E1%9E%80%E1%9F%86%E1%9E%9F%E1%9E%8F%E1%9F%8B%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8/%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%B6%E1%9E%80%E1%9F%92%E1%9E%9A%E1%9E%80%E1%9F%8B_%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8%20(40).mp3",
+      "tags": [
+        {
+          "en": "Tragic",
+          "kh": "តួកំសត់ស្រី"
+        },
+        {
+          "en": "Drama Pack",
+          "kh": "រឿងភាគ"
+        }
+      ]
+    },
+    {
+      "id": "role-tragic-woman-03",
+      "fileName": "ម៉ាក់ (6).mp3",
+      "relPath": "សម្លេងតួអង្គនីមួយៗ/15. តួកំសត់ស្រី/ម៉ាក់ (6).mp3",
+      "category": "character-roles",
+      "categoryLabelEn": "Character Roles",
+      "categoryLabelKh": "សម្លេងតួអង្គនីមួយៗ",
+      "gender": "Female",
+      "nameEn": "Tragic Woman 03",
+      "nameKh": "តួកំសត់ស្រី ៣",
+      "seconds": 10,
+      "sizeBytes": 239040,
+      "sha256": "f06f7901f282f772f35ba0de920960c8fda380565a19da82ead3a93147ac9c32",
+      "downloadUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/15.%20%E1%9E%8F%E1%9E%BD%E1%9E%80%E1%9F%86%E1%9E%9F%E1%9E%8F%E1%9F%8B%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8/%E1%9E%98%E1%9F%89%E1%9E%B6%E1%9E%80%E1%9F%8B%20(6).mp3",
+      "streamUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/15.%20%E1%9E%8F%E1%9E%BD%E1%9E%80%E1%9F%86%E1%9E%9F%E1%9E%8F%E1%9F%8B%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8/%E1%9E%98%E1%9F%89%E1%9E%B6%E1%9E%80%E1%9F%8B%20(6).mp3",
+      "tags": [
+        {
+          "en": "Tragic",
+          "kh": "តួកំសត់ស្រី"
+        },
+        {
+          "en": "Drama Pack",
+          "kh": "រឿងភាគ"
+        }
+      ]
+    },
+    {
+      "id": "role-tragic-woman-04",
+      "fileName": "ម៉ាក់ (13).mp3",
+      "relPath": "សម្លេងតួអង្គនីមួយៗ/15. តួកំសត់ស្រី/ម៉ាក់ (13).mp3",
+      "category": "character-roles",
+      "categoryLabelEn": "Character Roles",
+      "categoryLabelKh": "សម្លេងតួអង្គនីមួយៗ",
+      "gender": "Female",
+      "nameEn": "Tragic Woman 04",
+      "nameKh": "តួកំសត់ស្រី ៤",
+      "seconds": 12,
+      "sizeBytes": 288576,
+      "sha256": "c93b193b045ca2e4cf6211b58e19924b8beeb695cbab3a8d12b3e64a40f9f46f",
+      "downloadUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/15.%20%E1%9E%8F%E1%9E%BD%E1%9E%80%E1%9F%86%E1%9E%9F%E1%9E%8F%E1%9F%8B%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8/%E1%9E%98%E1%9F%89%E1%9E%B6%E1%9E%80%E1%9F%8B%20(13).mp3",
+      "streamUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/15.%20%E1%9E%8F%E1%9E%BD%E1%9E%80%E1%9F%86%E1%9E%9F%E1%9E%8F%E1%9F%8B%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8/%E1%9E%98%E1%9F%89%E1%9E%B6%E1%9E%80%E1%9F%8B%20(13).mp3",
+      "tags": [
+        {
+          "en": "Tragic",
+          "kh": "តួកំសត់ស្រី"
+        },
+        {
+          "en": "Drama Pack",
+          "kh": "រឿងភាគ"
+        }
+      ]
+    },
+    {
+      "id": "role-tragic-woman-05",
+      "fileName": "យាយ (3).mp3",
+      "relPath": "សម្លេងតួអង្គនីមួយៗ/15. តួកំសត់ស្រី/យាយ (3).mp3",
+      "category": "character-roles",
+      "categoryLabelEn": "Character Roles",
+      "categoryLabelKh": "សម្លេងតួអង្គនីមួយៗ",
+      "gender": "Female",
+      "nameEn": "Tragic Woman 05",
+      "nameKh": "តួកំសត់ស្រី ៥",
+      "seconds": 8.4,
+      "sizeBytes": 200448,
+      "sha256": "de3f40227085bc4c2d6118db15c73ff49c3fcb5ab050969d722175b584286f42",
+      "downloadUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/15.%20%E1%9E%8F%E1%9E%BD%E1%9E%80%E1%9F%86%E1%9E%9F%E1%9E%8F%E1%9F%8B%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8/%E1%9E%99%E1%9E%B6%E1%9E%99%20(3).mp3",
+      "streamUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/15.%20%E1%9E%8F%E1%9E%BD%E1%9E%80%E1%9F%86%E1%9E%9F%E1%9E%8F%E1%9F%8B%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8/%E1%9E%99%E1%9E%B6%E1%9E%99%20(3).mp3",
+      "tags": [
+        {
+          "en": "Tragic",
+          "kh": "តួកំសត់ស្រី"
+        },
+        {
+          "en": "Drama Pack",
+          "kh": "រឿងភាគ"
+        }
+      ]
+    },
+    {
+      "id": "role-crying-woman-01",
+      "fileName": "តួអាក្រក់_ស្រី (30).mp3",
+      "relPath": "សម្លេងតួអង្គនីមួយៗ/16. តួយំស្រី/តួអាក្រក់_ស្រី (30).mp3",
+      "category": "character-roles",
+      "categoryLabelEn": "Character Roles",
+      "categoryLabelKh": "សម្លេងតួអង្គនីមួយៗ",
+      "gender": "Female",
+      "nameEn": "Crying Woman 01",
+      "nameKh": "តួយំស្រី ១",
+      "seconds": 7.4,
+      "sizeBytes": 177408,
+      "sha256": "c897348947da2b0271b0f883cd0b7a2dad8107b36e10002bbc7d335ef0840284",
+      "downloadUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/16.%20%E1%9E%8F%E1%9E%BD%E1%9E%99%E1%9F%86%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8/%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%B6%E1%9E%80%E1%9F%92%E1%9E%9A%E1%9E%80%E1%9F%8B_%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8%20(30).mp3",
+      "streamUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/16.%20%E1%9E%8F%E1%9E%BD%E1%9E%99%E1%9F%86%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8/%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%B6%E1%9E%80%E1%9F%92%E1%9E%9A%E1%9E%80%E1%9F%8B_%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8%20(30).mp3",
+      "tags": [
+        {
+          "en": "Crying",
+          "kh": "តួយំស្រី"
+        },
+        {
+          "en": "Drama Pack",
+          "kh": "រឿងភាគ"
+        }
+      ]
+    },
+    {
+      "id": "role-crying-woman-02",
+      "fileName": "តួអាក្រក់_ស្រី (36).mp3",
+      "relPath": "សម្លេងតួអង្គនីមួយៗ/16. តួយំស្រី/តួអាក្រក់_ស្រី (36).mp3",
+      "category": "character-roles",
+      "categoryLabelEn": "Character Roles",
+      "categoryLabelKh": "សម្លេងតួអង្គនីមួយៗ",
+      "gender": "Female",
+      "nameEn": "Crying Woman 02",
+      "nameKh": "តួយំស្រី ២",
+      "seconds": 10.4,
+      "sizeBytes": 250560,
+      "sha256": "c66601f8f363a0dce4f07c450adfe09d534894885fca0e8889f050ccf1b0cf45",
+      "downloadUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/16.%20%E1%9E%8F%E1%9E%BD%E1%9E%99%E1%9F%86%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8/%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%B6%E1%9E%80%E1%9F%92%E1%9E%9A%E1%9E%80%E1%9F%8B_%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8%20(36).mp3",
+      "streamUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/16.%20%E1%9E%8F%E1%9E%BD%E1%9E%99%E1%9F%86%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8/%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%B6%E1%9E%80%E1%9F%92%E1%9E%9A%E1%9E%80%E1%9F%8B_%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8%20(36).mp3",
+      "tags": [
+        {
+          "en": "Crying",
+          "kh": "តួយំស្រី"
+        },
+        {
+          "en": "Drama Pack",
+          "kh": "រឿងភាគ"
+        }
+      ]
+    },
+    {
+      "id": "role-crying-woman-03",
+      "fileName": "តួអាក្រក់_ស្រី (41).mp3",
+      "relPath": "សម្លេងតួអង្គនីមួយៗ/16. តួយំស្រី/តួអាក្រក់_ស្រី (41).mp3",
+      "category": "character-roles",
+      "categoryLabelEn": "Character Roles",
+      "categoryLabelKh": "សម្លេងតួអង្គនីមួយៗ",
+      "gender": "Female",
+      "nameEn": "Crying Woman 03",
+      "nameKh": "តួយំស្រី ៣",
+      "seconds": 6.1,
+      "sizeBytes": 146880,
+      "sha256": "f0ce4f822825883c92ef1d4714e6e2f73d82c348f0f1b5c18e71a3ff7087a482",
+      "downloadUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/16.%20%E1%9E%8F%E1%9E%BD%E1%9E%99%E1%9F%86%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8/%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%B6%E1%9E%80%E1%9F%92%E1%9E%9A%E1%9E%80%E1%9F%8B_%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8%20(41).mp3",
+      "streamUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/16.%20%E1%9E%8F%E1%9E%BD%E1%9E%99%E1%9F%86%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8/%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%B6%E1%9E%80%E1%9F%92%E1%9E%9A%E1%9E%80%E1%9F%8B_%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8%20(41).mp3",
+      "tags": [
+        {
+          "en": "Crying",
+          "kh": "តួយំស្រី"
+        },
+        {
+          "en": "Drama Pack",
+          "kh": "រឿងភាគ"
+        }
+      ]
+    },
+    {
+      "id": "role-crying-woman-04",
+      "fileName": "ម៉ាក់ (5).mp3",
+      "relPath": "សម្លេងតួអង្គនីមួយៗ/16. តួយំស្រី/ម៉ាក់ (5).mp3",
+      "category": "character-roles",
+      "categoryLabelEn": "Character Roles",
+      "categoryLabelKh": "សម្លេងតួអង្គនីមួយៗ",
+      "gender": "Female",
+      "nameEn": "Crying Woman 04",
+      "nameKh": "តួយំស្រី ៤",
+      "seconds": 9.1,
+      "sizeBytes": 219456,
+      "sha256": "03368254dde0218fbe5d1c8438bc05cc84269bf8e6feb07d97a8c2f84cb20504",
+      "downloadUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/16.%20%E1%9E%8F%E1%9E%BD%E1%9E%99%E1%9F%86%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8/%E1%9E%98%E1%9F%89%E1%9E%B6%E1%9E%80%E1%9F%8B%20(5).mp3",
+      "streamUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/16.%20%E1%9E%8F%E1%9E%BD%E1%9E%99%E1%9F%86%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8/%E1%9E%98%E1%9F%89%E1%9E%B6%E1%9E%80%E1%9F%8B%20(5).mp3",
+      "tags": [
+        {
+          "en": "Crying",
+          "kh": "តួយំស្រី"
+        },
+        {
+          "en": "Drama Pack",
+          "kh": "រឿងភាគ"
+        }
+      ]
+    },
+    {
+      "id": "role-crying-woman-05",
+      "fileName": "យាយ (10).mp3",
+      "relPath": "សម្លេងតួអង្គនីមួយៗ/16. តួយំស្រី/យាយ (10).mp3",
+      "category": "character-roles",
+      "categoryLabelEn": "Character Roles",
+      "categoryLabelKh": "សម្លេងតួអង្គនីមួយៗ",
+      "gender": "Female",
+      "nameEn": "Crying Woman 05",
+      "nameKh": "តួយំស្រី ៥",
+      "seconds": 5.6,
+      "sizeBytes": 135360,
+      "sha256": "10377460a78f2bbdeb36967daec4dce976148cf8fc9145438991ac06bf19ba08",
+      "downloadUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/16.%20%E1%9E%8F%E1%9E%BD%E1%9E%99%E1%9F%86%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8/%E1%9E%99%E1%9E%B6%E1%9E%99%20(10).mp3",
+      "streamUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/16.%20%E1%9E%8F%E1%9E%BD%E1%9E%99%E1%9F%86%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8/%E1%9E%99%E1%9E%B6%E1%9E%99%20(10).mp3",
+      "tags": [
+        {
+          "en": "Crying",
+          "kh": "តួយំស្រី"
+        },
+        {
+          "en": "Drama Pack",
+          "kh": "រឿងភាគ"
+        }
+      ]
+    },
+    {
+      "id": "role-young-girl-01",
+      "fileName": "ក្មេងស្រី (1).mp3",
+      "relPath": "សម្លេងតួអង្គនីមួយៗ/17. តួក្មេងស្រី/ក្មេងស្រី (1).mp3",
+      "category": "character-roles",
+      "categoryLabelEn": "Character Roles",
+      "categoryLabelKh": "សម្លេងតួអង្គនីមួយៗ",
+      "gender": "Female",
+      "nameEn": "Young Girl 01",
+      "nameKh": "តួក្មេងស្រី ១",
+      "seconds": 6,
+      "sizeBytes": 142848,
+      "sha256": "390785bfcd12391234c658f29cf37453e58a66d856f57588a867b3348ad1e76c",
+      "downloadUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/17.%20%E1%9E%8F%E1%9E%BD%E1%9E%80%E1%9F%92%E1%9E%98%E1%9F%81%E1%9E%84%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8/%E1%9E%80%E1%9F%92%E1%9E%98%E1%9F%81%E1%9E%84%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8%20(1).mp3",
+      "streamUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/17.%20%E1%9E%8F%E1%9E%BD%E1%9E%80%E1%9F%92%E1%9E%98%E1%9F%81%E1%9E%84%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8/%E1%9E%80%E1%9F%92%E1%9E%98%E1%9F%81%E1%9E%84%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8%20(1).mp3",
+      "tags": [
+        {
+          "en": "Girl",
+          "kh": "តួក្មេងស្រី"
+        },
+        {
+          "en": "Drama Pack",
+          "kh": "រឿងភាគ"
+        }
+      ]
+    },
+    {
+      "id": "role-young-girl-02",
+      "fileName": "ក្មេងស្រី (2).mp3",
+      "relPath": "សម្លេងតួអង្គនីមួយៗ/17. តួក្មេងស្រី/ក្មេងស្រី (2).mp3",
+      "category": "character-roles",
+      "categoryLabelEn": "Character Roles",
+      "categoryLabelKh": "សម្លេងតួអង្គនីមួយៗ",
+      "gender": "Female",
+      "nameEn": "Young Girl 02",
+      "nameKh": "តួក្មេងស្រី ២",
+      "seconds": 6.7,
+      "sizeBytes": 161856,
+      "sha256": "3f6135986360eba518bd214f3f75bc990c3a6a892fc885c7d0b9789589f35905",
+      "downloadUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/17.%20%E1%9E%8F%E1%9E%BD%E1%9E%80%E1%9F%92%E1%9E%98%E1%9F%81%E1%9E%84%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8/%E1%9E%80%E1%9F%92%E1%9E%98%E1%9F%81%E1%9E%84%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8%20(2).mp3",
+      "streamUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/17.%20%E1%9E%8F%E1%9E%BD%E1%9E%80%E1%9F%92%E1%9E%98%E1%9F%81%E1%9E%84%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8/%E1%9E%80%E1%9F%92%E1%9E%98%E1%9F%81%E1%9E%84%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8%20(2).mp3",
+      "tags": [
+        {
+          "en": "Girl",
+          "kh": "តួក្មេងស្រី"
+        },
+        {
+          "en": "Drama Pack",
+          "kh": "រឿងភាគ"
+        }
+      ]
+    },
+    {
+      "id": "role-young-girl-03",
+      "fileName": "ក្មេងស្រី (3).mp3",
+      "relPath": "សម្លេងតួអង្គនីមួយៗ/17. តួក្មេងស្រី/ក្មេងស្រី (3).mp3",
+      "category": "character-roles",
+      "categoryLabelEn": "Character Roles",
+      "categoryLabelKh": "សម្លេងតួអង្គនីមួយៗ",
+      "gender": "Female",
+      "nameEn": "Young Girl 03",
+      "nameKh": "តួក្មេងស្រី ៣",
+      "seconds": 7.1,
+      "sizeBytes": 169920,
+      "sha256": "794de0fdde96ddd3924ce67cc739bc0a094b216d599a51af448ef4f436a5d947",
+      "downloadUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/17.%20%E1%9E%8F%E1%9E%BD%E1%9E%80%E1%9F%92%E1%9E%98%E1%9F%81%E1%9E%84%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8/%E1%9E%80%E1%9F%92%E1%9E%98%E1%9F%81%E1%9E%84%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8%20(3).mp3",
+      "streamUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/17.%20%E1%9E%8F%E1%9E%BD%E1%9E%80%E1%9F%92%E1%9E%98%E1%9F%81%E1%9E%84%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8/%E1%9E%80%E1%9F%92%E1%9E%98%E1%9F%81%E1%9E%84%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8%20(3).mp3",
+      "tags": [
+        {
+          "en": "Girl",
+          "kh": "តួក្មេងស្រី"
+        },
+        {
+          "en": "Drama Pack",
+          "kh": "រឿងភាគ"
+        }
+      ]
+    },
+    {
+      "id": "role-young-girl-04",
+      "fileName": "ក្មេងស្រី (4).mp3",
+      "relPath": "សម្លេងតួអង្គនីមួយៗ/17. តួក្មេងស្រី/ក្មេងស្រី (4).mp3",
+      "category": "character-roles",
+      "categoryLabelEn": "Character Roles",
+      "categoryLabelKh": "សម្លេងតួអង្គនីមួយៗ",
+      "gender": "Female",
+      "nameEn": "Young Girl 04",
+      "nameKh": "តួក្មេងស្រី ៤",
+      "seconds": 7.2,
+      "sizeBytes": 173376,
+      "sha256": "0ce5993ae499d06836df389f6a64ea6af1ddd35444cd3ae191a3ea77dd811a8b",
+      "downloadUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/17.%20%E1%9E%8F%E1%9E%BD%E1%9E%80%E1%9F%92%E1%9E%98%E1%9F%81%E1%9E%84%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8/%E1%9E%80%E1%9F%92%E1%9E%98%E1%9F%81%E1%9E%84%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8%20(4).mp3",
+      "streamUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/17.%20%E1%9E%8F%E1%9E%BD%E1%9E%80%E1%9F%92%E1%9E%98%E1%9F%81%E1%9E%84%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8/%E1%9E%80%E1%9F%92%E1%9E%98%E1%9F%81%E1%9E%84%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8%20(4).mp3",
+      "tags": [
+        {
+          "en": "Girl",
+          "kh": "តួក្មេងស្រី"
+        },
+        {
+          "en": "Drama Pack",
+          "kh": "រឿងភាគ"
+        }
+      ]
+    },
+    {
+      "id": "role-young-girl-05",
+      "fileName": "ក្មេងស្រី (5).mp3",
+      "relPath": "សម្លេងតួអង្គនីមួយៗ/17. តួក្មេងស្រី/ក្មេងស្រី (5).mp3",
+      "category": "character-roles",
+      "categoryLabelEn": "Character Roles",
+      "categoryLabelKh": "សម្លេងតួអង្គនីមួយៗ",
+      "gender": "Female",
+      "nameEn": "Young Girl 05",
+      "nameKh": "តួក្មេងស្រី ៥",
+      "seconds": 6.3,
+      "sizeBytes": 150336,
+      "sha256": "296634b43f5570cbcaca87767a1cf799f471f4197e6d32ef60947926e682cbf2",
+      "downloadUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/17.%20%E1%9E%8F%E1%9E%BD%E1%9E%80%E1%9F%92%E1%9E%98%E1%9F%81%E1%9E%84%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8/%E1%9E%80%E1%9F%92%E1%9E%98%E1%9F%81%E1%9E%84%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8%20(5).mp3",
+      "streamUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/17.%20%E1%9E%8F%E1%9E%BD%E1%9E%80%E1%9F%92%E1%9E%98%E1%9F%81%E1%9E%84%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8/%E1%9E%80%E1%9F%92%E1%9E%98%E1%9F%81%E1%9E%84%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8%20(5).mp3",
+      "tags": [
+        {
+          "en": "Girl",
+          "kh": "តួក្មេងស្រី"
+        },
+        {
+          "en": "Drama Pack",
+          "kh": "រឿងភាគ"
+        }
+      ]
+    },
+    {
+      "id": "role-grandma-01",
+      "fileName": "តួអាក្រក់_ស្រី (32).mp3",
+      "relPath": "សម្លេងតួអង្គនីមួយៗ/18. តួយាយ/តួអាក្រក់_ស្រី (32).mp3",
+      "category": "character-roles",
+      "categoryLabelEn": "Character Roles",
+      "categoryLabelKh": "សម្លេងតួអង្គនីមួយៗ",
+      "gender": "Female",
+      "nameEn": "Grandma Role 01",
+      "nameKh": "តួយាយ ១",
+      "seconds": 5.8,
+      "sizeBytes": 138816,
+      "sha256": "b5d03c3047c2ab35c72c93fc2892c511b56474913fa7e2fb52c569a9bb40955e",
+      "downloadUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/18.%20%E1%9E%8F%E1%9E%BD%E1%9E%99%E1%9E%B6%E1%9E%99/%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%B6%E1%9E%80%E1%9F%92%E1%9E%9A%E1%9E%80%E1%9F%8B_%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8%20(32).mp3",
+      "streamUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/18.%20%E1%9E%8F%E1%9E%BD%E1%9E%99%E1%9E%B6%E1%9E%99/%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%B6%E1%9E%80%E1%9F%92%E1%9E%9A%E1%9E%80%E1%9F%8B_%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8%20(32).mp3",
+      "tags": [
+        {
+          "en": "Grandma",
+          "kh": "តួយាយ"
+        },
+        {
+          "en": "Drama Pack",
+          "kh": "រឿងភាគ"
+        }
+      ]
+    },
+    {
+      "id": "role-grandma-02",
+      "fileName": "តួអាក្រក់_ស្រី (34).mp3",
+      "relPath": "សម្លេងតួអង្គនីមួយៗ/18. តួយាយ/តួអាក្រក់_ស្រី (34).mp3",
+      "category": "character-roles",
+      "categoryLabelEn": "Character Roles",
+      "categoryLabelKh": "សម្លេងតួអង្គនីមួយៗ",
+      "gender": "Female",
+      "nameEn": "Grandma Role 02",
+      "nameKh": "តួយាយ ២",
+      "seconds": 6.4,
+      "sizeBytes": 154368,
+      "sha256": "00350fb019b06a88801cddd358bac6b5c243b935427e1f7b271ed7a2c809b2df",
+      "downloadUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/18.%20%E1%9E%8F%E1%9E%BD%E1%9E%99%E1%9E%B6%E1%9E%99/%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%B6%E1%9E%80%E1%9F%92%E1%9E%9A%E1%9E%80%E1%9F%8B_%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8%20(34).mp3",
+      "streamUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/18.%20%E1%9E%8F%E1%9E%BD%E1%9E%99%E1%9E%B6%E1%9E%99/%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%B6%E1%9E%80%E1%9F%92%E1%9E%9A%E1%9E%80%E1%9F%8B_%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8%20(34).mp3",
+      "tags": [
+        {
+          "en": "Grandma",
+          "kh": "តួយាយ"
+        },
+        {
+          "en": "Drama Pack",
+          "kh": "រឿងភាគ"
+        }
+      ]
+    },
+    {
+      "id": "role-grandma-03",
+      "fileName": "តួអាក្រក់_ស្រី (35).mp3",
+      "relPath": "សម្លេងតួអង្គនីមួយៗ/18. តួយាយ/តួអាក្រក់_ស្រី (35).mp3",
+      "category": "character-roles",
+      "categoryLabelEn": "Character Roles",
+      "categoryLabelKh": "សម្លេងតួអង្គនីមួយៗ",
+      "gender": "Female",
+      "nameEn": "Grandma Role 03",
+      "nameKh": "តួយាយ ៣",
+      "seconds": 4.5,
+      "sizeBytes": 108288,
+      "sha256": "e2aed9b3b86e1f4b55f16af81bb7e5c7731c92db836837576e77d27e52efc6e4",
+      "downloadUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/18.%20%E1%9E%8F%E1%9E%BD%E1%9E%99%E1%9E%B6%E1%9E%99/%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%B6%E1%9E%80%E1%9F%92%E1%9E%9A%E1%9E%80%E1%9F%8B_%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8%20(35).mp3",
+      "streamUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/18.%20%E1%9E%8F%E1%9E%BD%E1%9E%99%E1%9E%B6%E1%9E%99/%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%B6%E1%9E%80%E1%9F%92%E1%9E%9A%E1%9E%80%E1%9F%8B_%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8%20(35).mp3",
+      "tags": [
+        {
+          "en": "Grandma",
+          "kh": "តួយាយ"
+        },
+        {
+          "en": "Drama Pack",
+          "kh": "រឿងភាគ"
+        }
+      ]
+    },
+    {
+      "id": "role-grandma-04",
+      "fileName": "តួអាក្រក់_ស្រី (39).mp3",
+      "relPath": "សម្លេងតួអង្គនីមួយៗ/18. តួយាយ/តួអាក្រក់_ស្រី (39).mp3",
+      "category": "character-roles",
+      "categoryLabelEn": "Character Roles",
+      "categoryLabelKh": "សម្លេងតួអង្គនីមួយៗ",
+      "gender": "Female",
+      "nameEn": "Grandma Role 04",
+      "nameKh": "តួយាយ ៤",
+      "seconds": 8.4,
+      "sizeBytes": 200448,
+      "sha256": "19aee8a74c204f45fae3b82657b65250dfc7bb15d8ef878632b9daee19441295",
+      "downloadUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/18.%20%E1%9E%8F%E1%9E%BD%E1%9E%99%E1%9E%B6%E1%9E%99/%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%B6%E1%9E%80%E1%9F%92%E1%9E%9A%E1%9E%80%E1%9F%8B_%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8%20(39).mp3",
+      "streamUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/18.%20%E1%9E%8F%E1%9E%BD%E1%9E%99%E1%9E%B6%E1%9E%99/%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%B6%E1%9E%80%E1%9F%92%E1%9E%9A%E1%9E%80%E1%9F%8B_%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8%20(39).mp3",
+      "tags": [
+        {
+          "en": "Grandma",
+          "kh": "តួយាយ"
+        },
+        {
+          "en": "Drama Pack",
+          "kh": "រឿងភាគ"
+        }
+      ]
+    },
+    {
+      "id": "role-grandma-05",
+      "fileName": "តួអាក្រក់_ស្រី (43).mp3",
+      "relPath": "សម្លេងតួអង្គនីមួយៗ/18. តួយាយ/តួអាក្រក់_ស្រី (43).mp3",
+      "category": "character-roles",
+      "categoryLabelEn": "Character Roles",
+      "categoryLabelKh": "សម្លេងតួអង្គនីមួយៗ",
+      "gender": "Female",
+      "nameEn": "Grandma Role 05",
+      "nameKh": "តួយាយ ៥",
+      "seconds": 7.7,
+      "sizeBytes": 184896,
+      "sha256": "81cb22f899d6e46855c102aba766ba451a95f3d6fa4571c23cc22d2b26245fd2",
+      "downloadUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/18.%20%E1%9E%8F%E1%9E%BD%E1%9E%99%E1%9E%B6%E1%9E%99/%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%B6%E1%9E%80%E1%9F%92%E1%9E%9A%E1%9E%80%E1%9F%8B_%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8%20(43).mp3",
+      "streamUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/18.%20%E1%9E%8F%E1%9E%BD%E1%9E%99%E1%9E%B6%E1%9E%99/%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%B6%E1%9E%80%E1%9F%92%E1%9E%9A%E1%9E%80%E1%9F%8B_%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8%20(43).mp3",
+      "tags": [
+        {
+          "en": "Grandma",
+          "kh": "តួយាយ"
+        },
+        {
+          "en": "Drama Pack",
+          "kh": "រឿងភាគ"
+        }
+      ]
+    },
+    {
+      "id": "role-mother-01",
+      "fileName": "ម៉ាក់ (3).mp3",
+      "relPath": "សម្លេងតួអង្គនីមួយៗ/19. តួម្ដាយ/ម៉ាក់ (3).mp3",
+      "category": "character-roles",
+      "categoryLabelEn": "Character Roles",
+      "categoryLabelKh": "សម្លេងតួអង្គនីមួយៗ",
+      "gender": "Female",
+      "nameEn": "Mother Role 01",
+      "nameKh": "តួម្ដាយ ១",
+      "seconds": 9.1,
+      "sizeBytes": 219456,
+      "sha256": "23b405cb07afec19d335f93a504e5e2be9af1da1bdc71c0e78b750063a12f060",
+      "downloadUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/19.%20%E1%9E%8F%E1%9E%BD%E1%9E%98%E1%9F%92%E1%9E%8A%E1%9E%B6%E1%9E%99/%E1%9E%98%E1%9F%89%E1%9E%B6%E1%9E%80%E1%9F%8B%20(3).mp3",
+      "streamUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/19.%20%E1%9E%8F%E1%9E%BD%E1%9E%98%E1%9F%92%E1%9E%8A%E1%9E%B6%E1%9E%99/%E1%9E%98%E1%9F%89%E1%9E%B6%E1%9E%80%E1%9F%8B%20(3).mp3",
+      "tags": [
+        {
+          "en": "Mother",
+          "kh": "តួម្ដាយ"
+        },
+        {
+          "en": "Drama Pack",
+          "kh": "រឿងភាគ"
+        }
+      ]
+    },
+    {
+      "id": "role-mother-02",
+      "fileName": "ម៉ាក់ (4).mp3",
+      "relPath": "សម្លេងតួអង្គនីមួយៗ/19. តួម្ដាយ/ម៉ាក់ (4).mp3",
+      "category": "character-roles",
+      "categoryLabelEn": "Character Roles",
+      "categoryLabelKh": "សម្លេងតួអង្គនីមួយៗ",
+      "gender": "Female",
+      "nameEn": "Mother Role 02",
+      "nameKh": "តួម្ដាយ ២",
+      "seconds": 7.2,
+      "sizeBytes": 173376,
+      "sha256": "256020b8262b0b815fb794b0335df6a6e39e839848307d6d3d4930654b624403",
+      "downloadUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/19.%20%E1%9E%8F%E1%9E%BD%E1%9E%98%E1%9F%92%E1%9E%8A%E1%9E%B6%E1%9E%99/%E1%9E%98%E1%9F%89%E1%9E%B6%E1%9E%80%E1%9F%8B%20(4).mp3",
+      "streamUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/19.%20%E1%9E%8F%E1%9E%BD%E1%9E%98%E1%9F%92%E1%9E%8A%E1%9E%B6%E1%9E%99/%E1%9E%98%E1%9F%89%E1%9E%B6%E1%9E%80%E1%9F%8B%20(4).mp3",
+      "tags": [
+        {
+          "en": "Mother",
+          "kh": "តួម្ដាយ"
+        },
+        {
+          "en": "Drama Pack",
+          "kh": "រឿងភាគ"
+        }
+      ]
+    },
+    {
+      "id": "role-mother-03",
+      "fileName": "ម៉ាក់ (16).mp3",
+      "relPath": "សម្លេងតួអង្គនីមួយៗ/19. តួម្ដាយ/ម៉ាក់ (16).mp3",
+      "category": "character-roles",
+      "categoryLabelEn": "Character Roles",
+      "categoryLabelKh": "សម្លេងតួអង្គនីមួយៗ",
+      "gender": "Female",
+      "nameEn": "Mother Role 03",
+      "nameKh": "តួម្ដាយ ៣",
+      "seconds": 7.4,
+      "sizeBytes": 177408,
+      "sha256": "e7c2d3e3bf40ea734f6e6a57c0b3c2d8aff565a1ebf05da1f90938f06c736808",
+      "downloadUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/19.%20%E1%9E%8F%E1%9E%BD%E1%9E%98%E1%9F%92%E1%9E%8A%E1%9E%B6%E1%9E%99/%E1%9E%98%E1%9F%89%E1%9E%B6%E1%9E%80%E1%9F%8B%20(16).mp3",
+      "streamUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/19.%20%E1%9E%8F%E1%9E%BD%E1%9E%98%E1%9F%92%E1%9E%8A%E1%9E%B6%E1%9E%99/%E1%9E%98%E1%9F%89%E1%9E%B6%E1%9E%80%E1%9F%8B%20(16).mp3",
+      "tags": [
+        {
+          "en": "Mother",
+          "kh": "តួម្ដាយ"
+        },
+        {
+          "en": "Drama Pack",
+          "kh": "រឿងភាគ"
+        }
+      ]
+    },
+    {
+      "id": "role-mother-04",
+      "fileName": "យាយ (11).mp3",
+      "relPath": "សម្លេងតួអង្គនីមួយៗ/19. តួម្ដាយ/យាយ (11).mp3",
+      "category": "character-roles",
+      "categoryLabelEn": "Character Roles",
+      "categoryLabelKh": "សម្លេងតួអង្គនីមួយៗ",
+      "gender": "Female",
+      "nameEn": "Mother Role 04",
+      "nameKh": "តួម្ដាយ ៤",
+      "seconds": 9.3,
+      "sizeBytes": 223488,
+      "sha256": "2b378f26314d6a5ecb4364d889d130e9b42576a9e63a7090b61e928d1e23a828",
+      "downloadUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/19.%20%E1%9E%8F%E1%9E%BD%E1%9E%98%E1%9F%92%E1%9E%8A%E1%9E%B6%E1%9E%99/%E1%9E%99%E1%9E%B6%E1%9E%99%20(11).mp3",
+      "streamUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/19.%20%E1%9E%8F%E1%9E%BD%E1%9E%98%E1%9F%92%E1%9E%8A%E1%9E%B6%E1%9E%99/%E1%9E%99%E1%9E%B6%E1%9E%99%20(11).mp3",
+      "tags": [
+        {
+          "en": "Mother",
+          "kh": "តួម្ដាយ"
+        },
+        {
+          "en": "Drama Pack",
+          "kh": "រឿងភាគ"
+        }
+      ]
+    },
+    {
+      "id": "role-mother-05",
+      "fileName": "អ្នកនិទាន_ស្រី (16).mp3",
+      "relPath": "សម្លេងតួអង្គនីមួយៗ/19. តួម្ដាយ/អ្នកនិទាន_ស្រី (16).mp3",
+      "category": "character-roles",
+      "categoryLabelEn": "Character Roles",
+      "categoryLabelKh": "សម្លេងតួអង្គនីមួយៗ",
+      "gender": "Female",
+      "nameEn": "Mother Role 05",
+      "nameKh": "តួម្ដាយ ៥",
+      "seconds": 8,
+      "sizeBytes": 192960,
+      "sha256": "cb5708a29985856c170d731f7cfdcab3f3f7cd54013d8718fbeb372f4d88ff10",
+      "downloadUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/19.%20%E1%9E%8F%E1%9E%BD%E1%9E%98%E1%9F%92%E1%9E%8A%E1%9E%B6%E1%9E%99/%E1%9E%A2%E1%9F%92%E1%9E%93%E1%9E%80%E1%9E%93%E1%9E%B7%E1%9E%91%E1%9E%B6%E1%9E%93_%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8%20(16).mp3",
+      "streamUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/19.%20%E1%9E%8F%E1%9E%BD%E1%9E%98%E1%9F%92%E1%9E%8A%E1%9E%B6%E1%9E%99/%E1%9E%A2%E1%9F%92%E1%9E%93%E1%9E%80%E1%9E%93%E1%9E%B7%E1%9E%91%E1%9E%B6%E1%9E%93_%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8%20(16).mp3",
+      "tags": [
+        {
+          "en": "Mother",
+          "kh": "តួម្ដាយ"
+        },
+        {
+          "en": "Drama Pack",
+          "kh": "រឿងភាគ"
+        }
+      ]
+    },
+    {
+      "id": "role-female-servant-01",
+      "fileName": "ម៉ាក់ (9).mp3",
+      "relPath": "សម្លេងតួអង្គនីមួយៗ/20. តួអ្នកបំរើស្រី/ម៉ាក់ (9).mp3",
+      "category": "character-roles",
+      "categoryLabelEn": "Character Roles",
+      "categoryLabelKh": "សម្លេងតួអង្គនីមួយៗ",
+      "gender": "Female",
+      "nameEn": "Female Servant 01",
+      "nameKh": "តួអ្នកបំរើស្រី ១",
+      "seconds": 6.3,
+      "sizeBytes": 150336,
+      "sha256": "45ba6761e4a1daaadf37d1934250d7df7fc247eb5fd3a5e2e93b8b66fd701d37",
+      "downloadUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/20.%20%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9F%92%E1%9E%93%E1%9E%80%E1%9E%94%E1%9F%86%E1%9E%9A%E1%9E%BE%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8/%E1%9E%98%E1%9F%89%E1%9E%B6%E1%9E%80%E1%9F%8B%20(9).mp3",
+      "streamUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/20.%20%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9F%92%E1%9E%93%E1%9E%80%E1%9E%94%E1%9F%86%E1%9E%9A%E1%9E%BE%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8/%E1%9E%98%E1%9F%89%E1%9E%B6%E1%9E%80%E1%9F%8B%20(9).mp3",
+      "tags": [
+        {
+          "en": "Servant",
+          "kh": "អ្នកបំរើស្រី"
+        },
+        {
+          "en": "Drama Pack",
+          "kh": "រឿងភាគ"
+        }
+      ]
+    },
+    {
+      "id": "role-female-servant-02",
+      "fileName": "ម៉ាក់ (11).mp3",
+      "relPath": "សម្លេងតួអង្គនីមួយៗ/20. តួអ្នកបំរើស្រី/ម៉ាក់ (11).mp3",
+      "category": "character-roles",
+      "categoryLabelEn": "Character Roles",
+      "categoryLabelKh": "សម្លេងតួអង្គនីមួយៗ",
+      "gender": "Female",
+      "nameEn": "Female Servant 02",
+      "nameKh": "តួអ្នកបំរើស្រី ២",
+      "seconds": 8,
+      "sizeBytes": 192960,
+      "sha256": "6546c33d29e3dbffc820b8c5542bfa4a791906c0f0ab74c3c4a29b75158c394e",
+      "downloadUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/20.%20%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9F%92%E1%9E%93%E1%9E%80%E1%9E%94%E1%9F%86%E1%9E%9A%E1%9E%BE%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8/%E1%9E%98%E1%9F%89%E1%9E%B6%E1%9E%80%E1%9F%8B%20(11).mp3",
+      "streamUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/20.%20%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9F%92%E1%9E%93%E1%9E%80%E1%9E%94%E1%9F%86%E1%9E%9A%E1%9E%BE%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8/%E1%9E%98%E1%9F%89%E1%9E%B6%E1%9E%80%E1%9F%8B%20(11).mp3",
+      "tags": [
+        {
+          "en": "Servant",
+          "kh": "អ្នកបំរើស្រី"
+        },
+        {
+          "en": "Drama Pack",
+          "kh": "រឿងភាគ"
+        }
+      ]
+    },
+    {
+      "id": "role-female-servant-03",
+      "fileName": "ម៉ាក់ (14).mp3",
+      "relPath": "សម្លេងតួអង្គនីមួយៗ/20. តួអ្នកបំរើស្រី/ម៉ាក់ (14).mp3",
+      "category": "character-roles",
+      "categoryLabelEn": "Character Roles",
+      "categoryLabelKh": "សម្លេងតួអង្គនីមួយៗ",
+      "gender": "Female",
+      "nameEn": "Female Servant 03",
+      "nameKh": "តួអ្នកបំរើស្រី ៣",
+      "seconds": 6.6,
+      "sizeBytes": 158400,
+      "sha256": "f1b632d24791acb57127ee39d3d2207f1b190588baf31a4137ed34d4254bf087",
+      "downloadUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/20.%20%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9F%92%E1%9E%93%E1%9E%80%E1%9E%94%E1%9F%86%E1%9E%9A%E1%9E%BE%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8/%E1%9E%98%E1%9F%89%E1%9E%B6%E1%9E%80%E1%9F%8B%20(14).mp3",
+      "streamUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/20.%20%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9F%92%E1%9E%93%E1%9E%80%E1%9E%94%E1%9F%86%E1%9E%9A%E1%9E%BE%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8/%E1%9E%98%E1%9F%89%E1%9E%B6%E1%9E%80%E1%9F%8B%20(14).mp3",
+      "tags": [
+        {
+          "en": "Servant",
+          "kh": "អ្នកបំរើស្រី"
+        },
+        {
+          "en": "Drama Pack",
+          "kh": "រឿងភាគ"
+        }
+      ]
+    },
+    {
+      "id": "role-female-servant-04",
+      "fileName": "យាយ (2).mp3",
+      "relPath": "សម្លេងតួអង្គនីមួយៗ/20. តួអ្នកបំរើស្រី/យាយ (2).mp3",
+      "category": "character-roles",
+      "categoryLabelEn": "Character Roles",
+      "categoryLabelKh": "សម្លេងតួអង្គនីមួយៗ",
+      "gender": "Female",
+      "nameEn": "Female Servant 04",
+      "nameKh": "តួអ្នកបំរើស្រី ៤",
+      "seconds": 8.5,
+      "sizeBytes": 204480,
+      "sha256": "5873de925bae0082cea4e708204808a801c6b2e7603858b97beea370cc54a4ee",
+      "downloadUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/20.%20%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9F%92%E1%9E%93%E1%9E%80%E1%9E%94%E1%9F%86%E1%9E%9A%E1%9E%BE%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8/%E1%9E%99%E1%9E%B6%E1%9E%99%20(2).mp3",
+      "streamUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/20.%20%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9F%92%E1%9E%93%E1%9E%80%E1%9E%94%E1%9F%86%E1%9E%9A%E1%9E%BE%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8/%E1%9E%99%E1%9E%B6%E1%9E%99%20(2).mp3",
+      "tags": [
+        {
+          "en": "Servant",
+          "kh": "អ្នកបំរើស្រី"
+        },
+        {
+          "en": "Drama Pack",
+          "kh": "រឿងភាគ"
+        }
+      ]
+    },
+    {
+      "id": "role-female-servant-05",
+      "fileName": "យាយ (8).mp3",
+      "relPath": "សម្លេងតួអង្គនីមួយៗ/20. តួអ្នកបំរើស្រី/យាយ (8).mp3",
+      "category": "character-roles",
+      "categoryLabelEn": "Character Roles",
+      "categoryLabelKh": "សម្លេងតួអង្គនីមួយៗ",
+      "gender": "Female",
+      "nameEn": "Female Servant 05",
+      "nameKh": "តួអ្នកបំរើស្រី ៥",
+      "seconds": 8.7,
+      "sizeBytes": 207936,
+      "sha256": "8de16ac7be060ada9f4cc75f7ede1eb9ad6986d9894a9137f8f17d7560c9d31c",
+      "downloadUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/20.%20%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9F%92%E1%9E%93%E1%9E%80%E1%9E%94%E1%9F%86%E1%9E%9A%E1%9E%BE%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8/%E1%9E%99%E1%9E%B6%E1%9E%99%20(8).mp3",
+      "streamUrl": "https://raw.githubusercontent.com/sorithya/professor-ai-voice-vault/main/%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9B%E1%9F%81%E1%9E%84%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%93%E1%9E%B8%E1%9E%98%E1%9E%BD%E1%9E%99%E1%9F%97/20.%20%E1%9E%8F%E1%9E%BD%E1%9E%A2%E1%9F%92%E1%9E%93%E1%9E%80%E1%9E%94%E1%9F%86%E1%9E%9A%E1%9E%BE%E1%9E%9F%E1%9F%92%E1%9E%9A%E1%9E%B8/%E1%9E%99%E1%9E%B6%E1%9E%99%20(8).mp3",
+      "tags": [
+        {
+          "en": "Servant",
+          "kh": "អ្នកបំរើស្រី"
+        },
+        {
+          "en": "Drama Pack",
+          "kh": "រឿងភាគ"
+        }
+      ]
+    },
     {
       "id": "actress-1",
       "fileName": "actress-1.wav",
